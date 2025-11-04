@@ -1,0 +1,77 @@
+<!DOCTYPE html> 
+<html> 
+
+<style>
+p {
+  border: 0px;
+  padding: 0px;
+  margin: 0px;
+  margin-block-start: 0px;
+  margin-block-end: 0px;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  border: 0px;
+  padding: 0px;
+  margin: 0px;
+  margin-block-start: 0px;
+  margin-block-end: 0px;
+}
+</style>
+
+<body>
+<p>
+	<video id="video-intro" muted="" style="height: 100%; position:absolute; bottom:0; right:0;">
+		<source src="" type="video/webm">
+	</video>
+</p>
+
+<script type="text/javascript" src="qrc:///qtwebchannel/qwebchannel.js"></script>
+
+<script>
+
+	
+function getVideo() {
+	return document.getElementById('video-intro');
+}
+
+function setVideoLoop(value) {
+	getVideo().loop = value
+}
+
+function setAutoPlay(value) {
+	getVideo().autoplay = value
+}
+
+function setSrc(url) {
+	getVideo().src = url
+}
+
+function playVideo() {
+	getVideo().play()
+}
+
+var backend;
+
+window.onload = function()
+{
+	new QWebChannel(qt.webChannelTransport, function(channel) {
+		// all published objects are available in channel.objects under
+		// the identifier set in their attached WebChannel.id property
+		backend = channel.objects.backend
+		
+		getVideo().onended = function() {
+			if (typeof backend !== "undefined") {
+				backend.videoEnded()
+			}
+		}
+	})
+}
+
+
+</script>
+
+</body> 
+</html>

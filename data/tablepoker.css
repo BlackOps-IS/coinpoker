@@ -1,0 +1,226 @@
+/* theme specific mixins */
+/* global mixins */
+#ChipsTextColor {
+  color: rgba(0, 0, 0, 0.25);
+  background: rgba(0, 0, 0, 0.5); }
+
+QScrollBar:vertical {
+  border: none;
+  background: transparent;
+  width: 9px;
+  margin: 0 4px 1px 0px;
+  padding: 0; }
+
+QScrollBar::handle:vertical {
+  border: none;
+  border-radius: 2px;
+  background-color: grey;
+  min-height: 30px; }
+
+QScrollBar::add-line:vertical {
+  background: transparent;
+  height: 0px;
+  subcontrol-position: bottom;
+  subcontrol-origin: margin; }
+
+QScrollBar::sub-line:vertical {
+  background-color: #1c1c22;
+  border: none;
+  height: 0;
+  subcontrol-position: top;
+  subcontrol-origin: margin; }
+
+QScrollBar::up-arrow:vertical, QScrollBar::down-arrow:vertical {
+  height: 0px; }
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+  background: none; }
+
+QScrollBar:horizontal {
+  border: none;
+  background: transparent;
+  height: 5px;
+  margin: 0px;
+  padding: 0px; }
+
+QScrollBar::handle:horizontal {
+  border-radius: 2px;
+  background: transparent;
+  min-width: 15px; }
+
+QScrollBar::add-line:horizontal {
+  background: transparent;
+  width: 0px;
+  subcontrol-position: right;
+  subcontrol-origin: margin; }
+
+QScrollBar::sub-line:horizontal {
+  background: transparent;
+  width: 0px;
+  subcontrol-position: left;
+  subcontrol-origin: margin; }
+
+QScrollBar::up-arrow:horizontal, QScrollBar::down-arrow:horizontal {
+  width: 0px; }
+
+QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal {
+  background: none; }
+
+QAbstractScrollArea::corner {
+  background: transparent; }
+
+QWidget {
+  font-size: 14px;
+  font-weight: normal; }
+
+QToolTip {
+  border: none;
+  border-radius: 5px;
+  background-color: #2B2D39;
+  color: #FFFFFF;
+  font-size: 14px; }
+
+#WindowCaption {
+  color: #cccccc;
+  font-size: 12px; }
+
+#HandValue {
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: bold; }
+
+#ReplayText {
+  color: #FFFFFF; }
+
+#ReplayHand {
+  border: none;
+  border-radius: 5px;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding-left: 28px;
+  text-align: left;
+  background-image: url(./gfx/replay.png);
+  background-repeat: no-repeat;
+  color: #FFFFFF;
+  font-size: 14px; }
+
+#ReplayHand::hover {
+  text-decoration: underline; }
+
+#ReplayHand::pressed {
+  color: #FFFFFF;
+  margin-top: 1px;
+  margin-bottom: 0;
+  padding-top: 1px; }
+
+#ReplayHand::disabled {
+  background-image: url(./gfx/replay.png);
+  background-repeat: no-repeat;
+  color: #8a8a8a;
+  height: 20px; }
+
+#GameNotification {
+  border: none;
+  border-radius: 6px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #FFFFFF;
+  font-size: 18px;
+  padding: 5px; }
+
+#PlayArea {
+  background: transparent; }
+
+#BuyinDialog {
+  border: none;
+  background: transparent;
+  color: #FFFFFF; }
+
+#ButtonSitOut, #ButtonSubmit, #ButtonWaiting {
+  color: #ffffff;
+  border: 2px solid #0FA051;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: capitalize;
+  border-radius: 20px; }
+  #ButtonSitOut:hover, #ButtonSubmit:hover, #ButtonWaiting:hover {
+    background-color: rgba(15, 160, 81, 0.15); }
+  #ButtonSitOut:pressed, #ButtonSubmit:pressed, #ButtonWaiting:pressed {
+    background-color: #0fa051; }
+  #ButtonSitOut:disabled, #ButtonSubmit:disabled, #ButtonWaiting:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#ButtonSitOut::disabled, #ButtonSurrender::disabled, #ButtonSubmit::disabled, #ButtonAutoMove::disabled, #ButtonTimeBank::disabled {
+  etch-disabled-text: transparent; }
+
+#ButtonAutoMove, #ButtonReOrder, #ButtonTimeBank {
+  border: 1px solid #FFFFFF;
+  border-radius: 5px;
+  background-color: transparent;
+  color: #FFFFFF;
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: uppercase; }
+
+#LeaderBoardButton {
+  color: #ffffff;
+  border: 2px solid #AAA;
+  background-color: rgba(33, 36, 46, 0.125);
+  border-radius: 18px;
+  font-size: 16px;
+  text-transform: capitalize;
+  padding: 8px; }
+
+#WaitingInfo, #WaitingPlayers {
+  color: #FFFFFF;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 5px; }
+
+#timebank {
+  color: #ffffff;
+  border: 2px solid #6a6862;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  qproperty-borderWidth: 2;
+  qproperty-borderColor: #6a6862;
+  qproperty-disabledBorderColor: #9d9b95;
+  qproperty-borderRadius: 0.5; }
+  #timebank:hover {
+    background-color: rgba(106, 104, 98, 0.15); }
+  #timebank:pressed {
+    background-color: #6a6862; }
+  #timebank:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+QCheckBox#ChatOption::indicator {
+  width: 20px;
+  height: 20px; }
+
+QCheckBox#ChatOption::indicator::unchecked {
+  background: url(./gfx/icon_checkbox20.png); }
+
+QCheckBox#ChatOption::indicator::checked {
+  background: url(./gfx/icon_checkbox20_checked.png); }
+
+QCheckBox#ChatOption {
+  background-color: rgba(0, 0, 0, 0.4);
+  color: #ffffff;
+  padding: 5px;
+  border-radius: 5px; }
+
+#ChipsTextColor {
+  color: #252836;
+  background: #252836; }
+
+#ClientHandStrength {
+  color: #ffffff; }
+
+#RngChatTab #container {
+  background-color: #26262c; }

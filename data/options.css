@@ -1,0 +1,44 @@
+/* theme specific mixins */
+/* global mixins */
+QWidget {
+  background-color: #26262c; }
+
+QCheckBox::indicator {
+  height: 20px;
+  width: 20px;
+  background-color: #fff; }
+
+QCheckBox::indicator::unchecked {
+  background: url(./gfx/icon_checkbox20.png); }
+
+QCheckBox::indicator::checked {
+  background: url(./gfx/icon_checkbox20_checked.png); }
+
+#AdvancedOptionHeader {
+  font-size: 14px;
+  font-weight: bold;
+  color: #cccccc; }
+
+#AdvancedOption {
+  font-size: 14px;
+  font-weight: normal;
+  color: #aaaaaa;
+  spacing: 10px; }
+
+QPushButton#btnShowRaiseButtonsConfig {
+  color: #aaaaaa;
+  border: 2px solid #45b5da;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal; }
+
+QPushButton#btnShowRaiseButtonsConfig:hover {
+  background-color: rgba(69, 181, 218, 0.15); }
+
+QPushButton#btnShowRaiseButtonsConfig:pressed {
+  background-color: #45b5da; }
+
+QPushButton#btnShowRaiseButtonsConfig:disabled {
+  color: grey;
+  border: 2px solid grey; }

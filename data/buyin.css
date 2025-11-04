@@ -1,0 +1,367 @@
+/* theme specific mixins */
+/* global mixins */
+QTabWidget::pane {
+  border: none;
+  background: #303037; }
+
+QTabWidget {
+  background-color: #303037;
+  border: 0px; }
+
+QTabBar::tab {
+  min-width: 160px;
+  min-height: 34px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: normal;
+  margin-top: 12px;
+  margin-bottom: 12px; }
+
+QTabBar::tab:first {
+  border-style: solid;
+  border-width: 2px;
+  border-color: #db495b;
+  border-top-left-radius: 17px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 17px; }
+
+QTabBar::tab:last {
+  border-style: solid;
+  border-width: 2px;
+  border-color: #db495b;
+  border-top-left-radius: 0;
+  border-top-right-radius: 17px;
+  border-bottom-right-radius: 17px;
+  border-bottom-left-radius: 0; }
+
+QTabWidget::tab-bar {
+  alignment: center; }
+
+QTabBar::tab::selected {
+  background: #db495b;
+  color: #ffffff; }
+
+#tabFrame {
+  background: #303037; }
+
+QHeaderView {
+  background-color: #1c1c22;
+  min-height: 30px;
+  text-transform: uppercase; }
+
+QHeaderView::section {
+  background-color: #1c1c22;
+  border: none;
+  color: #aaaaaa;
+  font-weight: normal; }
+
+QHeaderView::section:horizontal {
+  margin-left: 12px;
+  margin-right: 12px; }
+
+QTableView, QTableView::item {
+  outline: 0;
+  color: #cccccc;
+  background-color: #303037;
+  border-bottom: 1px solid #3f3f45;
+  padding-left: 12px; }
+
+QTableView, QTableView::item:first {
+  padding-left: 0px; }
+
+QTableView::item:selected {
+  background-color: #2b2b31;
+  color: #cccccc; }
+
+QHeaderView::down-arrow {
+  subcontrol-origin: padding;
+  subcontrol-position: center right;
+  image: url(gfx/arrow_down.png); }
+
+QHeaderView::up-arrow {
+  subcontrol-origin: padding;
+  subcontrol-position: center right;
+  image: url(gfx/arrow_up.png); }
+
+QWidget#BuyinForm {
+  background: rgba(0, 0, 0, 0.5); }
+
+#titleBar {
+  background-color: #1c1c22;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px; }
+
+#titleBar #titleLabel {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: none; }
+
+#titleBar #closeButton {
+  background: none;
+  border: none;
+  background-image: url(./gfx/icon_close.png);
+  background-position: center center;
+  background-origin: padding;
+  background-repeat: none; }
+
+QWidget#balancePlane {
+  background: #303037;
+  border-bottom: 1px solid #303037; }
+
+QWidget#balancePlane QLabel {
+  color: #ccc;
+  font-size: 16px;
+  font-weight: normal; }
+
+QWidget#balancePlane QLabel#lblBankrollPrimary {
+  color: #e9485c; }
+
+QWidget#balancePlane QLabel#lblSeparator {
+  color: #e9485c; }
+
+QWidget#balancePlane QLabel#lblBankrollSecondary {
+  color: #e9485c; }
+
+#btnConvert {
+  color: #45b5da;
+  border: 2px solid #45b5da;
+  background-color: #2c2c32;
+  border-radius: 15px;
+  outline: 0;
+  font-weight: bold;
+  text-transform: normal; }
+
+#btnConvert:hover {
+  background-color: rgba(69, 181, 218, 0.15); }
+
+#btnConvert:pressed {
+  color: #ffffff;
+  background-color: #45b5da; }
+
+#btnConvert:disabled {
+  color: grey;
+  border: 2px solid grey; }
+
+QLabel#infoLabel {
+  background: #303037;
+  padding: 10px 10px 0px 10px;
+  font-weight: bold;
+  color: #ccc;
+  font-size: 20px; }
+
+#content {
+  background-color: #26262c;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px; }
+
+#labelMinAmount, #labelMaxAmount {
+  color: #e9485c;
+  font-size: 12px; }
+
+QLabel#label1, QLabel#label1_2 {
+  font-size: 18px;
+  color: #ccc; }
+
+QLabel#label_5 {
+  font-weight: bold;
+  font-size: 18px;
+  color: #ccc; }
+
+QLabel#CurrencySymbol {
+  font-weight: bold;
+  font-size: 18px;
+  color: #ccc; }
+
+#buyinAcceptButton {
+  color: #ffffff;
+  border: 2px solid #67c28e;
+  background-color: #2c2c32;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal; }
+  #buyinAcceptButton:hover {
+    background-color: rgba(103, 194, 142, 0.15); }
+  #buyinAcceptButton:pressed {
+    background-color: #67c28e; }
+  #buyinAcceptButton:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#buyinCancelButton {
+  color: #ffffff;
+  border: 2px solid #db495b;
+  background-color: #2c2c32;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal; }
+  #buyinCancelButton:hover {
+    background-color: rgba(219, 73, 91, 0.15); }
+  #buyinCancelButton:pressed {
+    background-color: #db495b; }
+  #buyinCancelButton:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+QLabel#buyinLabel, #labelRebuyCount {
+  color: #ccc;
+  font-size: 19px;
+  font-weight: bold; }
+
+QLabel#buyin {
+  font-weight: bold;
+  font-size: 18px;
+  color: #ccc; }
+
+#labelRebuyCost, #labelRebuyChips, #labelRebuyAvailable {
+  font-weight: bold;
+  font-size: 18px;
+  color: #ccc; }
+
+QLabel#buyinDesc, #labelRebuyCostAmount, #labelRebuyChipsAmount, #labelRebuyAvailableAmount {
+  font-weight: bold;
+  font-size: 16px;
+  color: #ccc; }
+
+QLabel#rematchFreeText {
+  qproperty-alignment: AlignCenter;
+  qproperty-wordWrap: true;
+  color: #ccc; }
+
+QLabel#gameStartsInPostfixLabel {
+  color: #ccc; }
+
+QLabel#errorMessage, QLabel#infoMessage {
+  border-radius: 3px;
+  padding: 10px 10px 10px 10px;
+  font-size: 16px; }
+
+QLabel#errorMessage {
+  background-color: #fbe7e8;
+  border: 1px solid #f6d0cf;
+  color: #d43c3b; }
+
+QLabel#infoMessage {
+  background-color: #def9ea;
+  border: 1px solid #0ea151;
+  qproperty-alignment: AlignCenter; }
+
+QLabel#infoMessagePlain {
+  qproperty-alignment: AlignCenter;
+  color: #e9485c; }
+
+QWidget#SpinnerWidget {
+  background-color: rgba(255, 255, 255, 0.65);
+  border-radius: 5px; }
+
+Spinner {
+  color: #e9485c;
+  qproperty-spinner_color: gray; }
+
+#buyinMinValue, #buyinMaxValue {
+  border: none;
+  background: #303037;
+  color: #ccc;
+  border-radius: 5px;
+  text-transform: none; }
+
+QSlider {
+  height: 26px; }
+
+QSlider::groove:horizontal {
+  background-color: #1c1c22;
+  height: 16px;
+  border-radius: 8px; }
+
+QSlider::sub-page:horizontal {
+  background: #43434c;
+  border-radius: 8px; }
+
+QSlider::handle:horizontal {
+  background: #db495b;
+  width: 26px;
+  height: 26px;
+  margin-top: -5px;
+  margin-bottom: -5px;
+  border-radius: 13px;
+  border-image: none; }
+
+#txtBuyinAmount, #txtPrizeAmount {
+  min-height: 20px;
+  max-width: 180px;
+  border-radius: 15px;
+  border: none;
+  qproperty-alignment: AlignCenter;
+  font-size: 14px;
+  font-weight: normal;
+  color: #ccc;
+  background-color: #303037; }
+
+QLineEdit {
+  min-height: 42px;
+  max-width: 180px;
+  border-radius: 21px;
+  border: none;
+  qproperty-alignment: AlignCenter;
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #303037;
+  lineedit-password-character: 42; }
+
+#buttonRebuyDecr {
+  background: none;
+  border: none;
+  background-image: url(./gfx/icon_minus.png);
+  background-position: center center;
+  background-origin: padding;
+  background-repeat: none; }
+
+#buttonRebuyIncr {
+  background: none;
+  border: none;
+  background-image: url(./gfx/icon_plus.png);
+  background-position: center center;
+  background-origin: padding;
+  background-repeat: none; }
+
+#txtRebuyCount {
+  min-height: 20px;
+  max-width: 180px;
+  border-radius: 0px;
+  border-width: 4px;
+  border-image: url(./gfx/input.png) 4px 4px 4px 4px repeat repeat;
+  qproperty-alignment: AlignCenter;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ccc;
+  background-color: transparent; }
+
+/*only for poker cash*/
+#ExpandableLabelDescription {
+  font-size: 14px;
+  color: #ccc;
+  font-weight: bold; }
+
+#ExpandableClickZone {
+  padding: 10px 0px; }
+
+#HLine {
+  color: #303037; }
+
+#AdvancedOption {
+  font-size: 14px;
+  color: #ccc; }
+
+QCheckBox::indicator {
+  height: 20px;
+  width: 20px;
+  background-color: #fff; }
+
+QCheckBox::indicator::unchecked {
+  background: url(./gfx/icon_checkbox20.png); }
+
+QCheckBox::indicator::checked {
+  background: url(./gfx/icon_checkbox20_checked.png); }

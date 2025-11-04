@@ -1,0 +1,212 @@
+/* theme specific mixins */
+/* global mixins */
+/* theme specific mixins */
+/* global mixins */
+#WindowCaption {
+  color: #cccccc;
+  font-size: 12px; }
+
+#HandValue {
+  color: white;
+  font-size: 16px;
+  font-weight: bold; }
+
+#ReplayText {
+  color: white; }
+
+#ReplayHand {
+  border: none;
+  border-radius: 5px;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding-left: 30px;
+  text-align: left;
+  background-image: url(./gfx/replay.png);
+  background-repeat: no-repeat;
+  color: white;
+  font-size: 14px; }
+
+#ReplayHand::hover {
+  text-decoration: underline; }
+
+#ReplayHand::pressed {
+  color: white;
+  margin-top: 1px;
+  margin-bottom: 0;
+  padding-top: 1px; }
+
+#ReplayHand::disabled {
+  background-image: url(./gfx/replay.png);
+  background-repeat: no-repeat;
+  color: #8a8a8a;
+  height: 20px; }
+
+#GameNotification {
+  border: none;
+  border-radius: 6px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  font-size: 18px;
+  padding: 5px; }
+
+#RowReset {
+  border: 1px solid #810000;
+  border-radius: 4px;
+  background: #ee0000;
+  color: white;
+  font-weight: bold;
+  font-size: 14px; }
+
+#PlayerInfo {
+  border: none;
+  border-radius: 6px;
+  background-color: rgba(0, 0, 0, 0.4);
+  color: white; }
+
+#PlayArea {
+  background: transparent; }
+
+#ChipPoint {
+  font-size: 14px;
+  font-weight: bold;
+  color: white; }
+
+#ChipPointShadow {
+  font-size: 14px;
+  color: transparent; }
+
+#ChineseCardFocus {
+  border: 3px solid #E75B40;
+  border-radius: 5px; }
+
+#ChineseCardFront::hover {
+  border: 3px solid black;
+  border-radius: 5px; }
+
+#ChineseCardHotColor {
+  color: #FFA814; }
+
+#BuyinDialog {
+  border: none;
+  background: transparent;
+  color: white; }
+
+#ButtonSitOut, #ButtonSubmit, #ButtonWaiting {
+  color: #ffffff;
+  border: 2px solid #0FA051;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: capitalize;
+  border-radius: 20px; }
+
+#ButtonSitOut:hover, #ButtonSubmit:hover, #ButtonWaiting:hover {
+  background-color: rgba(15, 160, 81, 0.15); }
+
+#ButtonSitOut:pressed, #ButtonSubmit:pressed, #ButtonWaiting:pressed {
+  background-color: #0fa051; }
+
+#ButtonSitOut:disabled, #ButtonSubmit:disabled, #ButtonWaiting:disabled {
+  color: grey;
+  border: 2px solid grey; }
+
+#ButtonSitOut::hover, #ButtonSubmit::hover, #ButtonWaiting::hover {
+  background-color: #11b75d; }
+
+#ButtonSitOut::pressed, #ButtonSubmit::pressed, #ButtonWaiting::pressed {
+  border: 1px solid #0d8945;
+  background-color: #0d8945; }
+
+#ButtonSurrender {
+  border-radius: 5px;
+  border: 1px solid #D23C3D;
+  background-color: #D23C3D;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: uppercase; }
+
+#ButtonSurrender::hover {
+  background-color: #e24C4D; }
+
+#ButtonSurrender::pressed {
+  border: 1px solid #c22C2D;
+  background-color: #c22C2D; }
+
+#ButtonSitOut::disabled, #ButtonSurrender::disabled, #ButtonSubmit::disabled, #ButtonAutoMove::disabled, #ButtonTimeBank::disabled {
+  etch-disabled-text: transparent; }
+
+#ButtonSubmit::disabled, #ButtonWaiting::disabled {
+  border: 1px solid #595959;
+  background-color: #595959; }
+
+#ButtonAutoMove, #ButtonReOrder, #ButtonTimeBank {
+  border: 1px solid #FFFFFF;
+  border-radius: 20px;
+  background-color: transparent;
+  color: #FFFFFF;
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: uppercase; }
+
+#ButtonAutoMove::hover, #ButtonReOrder::hover, #ButtonTimeBank::hover {
+  background-color: rgba(255, 255, 255, 0.2); }
+
+#ButtonAutoMove::pressed, #ButtonReOrder::pressed, #ButtonTimeBank::pressed {
+  border: 1px solid #999999;
+  color: #999999; }
+
+#ButtonTimeBank::disabled {
+  background-color: #ffa814; }
+
+#CardDropArea {
+  border-width: 12px;
+  border-image: url(./gfx/card_drop_area_border.png) 13 13 13 13 stretch stretch; }
+
+#Card {
+  margin: 1px;
+  border: none;
+  border-radius: 3px;
+  background-color: rgba(255, 255, 255, 0.05); }
+
+#Card::hover {
+  background-color: rgba(0, 0, 0, 0.4); }
+
+#CancelRow {
+  margin: 3px;
+  border: none;
+  border-radius: 5px;
+  background-color: #EE2D40;
+  color: transparent;
+  border-image: url(gfx/cross.png) stretch; }
+
+#CancelRow::hover {
+  background-color: #fe3d50; }
+
+#CancelRow::pressed {
+  color: #eeeeee;
+  background-color: #de1d30; }
+
+#WaitingInfo, #WaitingPlayers {
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 5px; }
+
+QCheckBox#ChatOption::indicator {
+  width: 20px;
+  height: 20px; }
+
+QCheckBox#ChatOption::indicator::unchecked {
+  background: url(./gfx/icon_checkbox20.png); }
+
+QCheckBox#ChatOption::indicator::checked {
+  background: url(./gfx/icon_checkbox20_checked.png); }
+
+QCheckBox#ChatOption {
+  background-color: rgba(0, 0, 0, 0.4);
+  color: #FFFFFF;
+  padding: 5px;
+  border-radius: 5px; }

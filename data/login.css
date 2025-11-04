@@ -1,0 +1,202 @@
+/* theme specific mixins */
+/* global mixins */
+#imageBackgroundWidget {
+  background-color: #000; }
+
+#rightSideTopWidget, #rightSideTopWidget #scrollAreaWidgetContents, QStackedWidget#stackedWidget, #loginPartPage #scrollArea #scrollAreaWidgetContents {
+  background-color: #26262c; }
+
+#rightSideBottomWidget {
+  background-color: #26262c;
+  border-top: 1px solid #2c2c32; }
+
+Spinner {
+  qproperty-spinner_color: #c74353; }
+
+QLabel {
+  color: #fff; }
+
+QLineEdit {
+  background-color: #303037;
+  selection-background-color: darkgray;
+  qproperty-alignment: AlignCenter;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 25px;
+  border: 2px solid #666666;
+  border-image: none; }
+
+QLabel#loginTitleLabel, QLabel#remindTitleLabel, QLabel#metaOrLabel {
+  font-weight: bold;
+  font-size: 24px;
+  color: #aaaaaa;
+  text-transform: none; }
+
+#metaLoginButton {
+  qproperty-icon: url("./gfx/metamask_logo.png") on;
+  border-color: #f5841e; }
+  #metaLoginButton:hover, #metaLoginButton:checked {
+    background-color: #33323a; }
+  #metaLoginButton:disabled {
+    border-color: #d66b0a; }
+
+QLabel#forgotPasswordTextLabel {
+  font-size: 14px;
+  color: #aaaaaa; }
+
+QLabel#forgotPasswordLabel, QLabel#remindBackLabel {
+  color: #db495b;
+  font-size: 14px;
+  text-decoration: underline; }
+
+#rightSideBottomWidget QLabel {
+  color: #aaaaaa;
+  text-transform: none; }
+
+#createAccountButton {
+  color: #ffffff;
+  border: 2px solid #45b5da;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal; }
+  #createAccountButton:hover {
+    background-color: rgba(69, 181, 218, 0.15); }
+  #createAccountButton:pressed {
+    background-color: #45b5da; }
+  #createAccountButton:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#createAccountButton[initialized=false] {
+  background-color: #444; }
+
+#leftSideBottomWidget QPushButton {
+  color: #ffffff;
+  border: 2px solid #666666;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  color: #ffffff; }
+  #leftSideBottomWidget QPushButton:hover {
+    background-color: rgba(102, 102, 102, 0.15); }
+  #leftSideBottomWidget QPushButton:pressed {
+    background-color: #666666; }
+  #leftSideBottomWidget QPushButton:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#leftTitleLabel {
+  font-size: 33px;
+  TEXT-transform: uppercase;
+  font-weight: bold;
+  color: #fff; }
+
+#leftDescLabel {
+  font-size: 13px;
+  color: #fff; }
+
+#pleaseWaitPage QLabel, #remindPleaseWaitPart QLabel, #softwareUpdatePage QLabel {
+  color: #aaaaaa; }
+
+QProgressBar#softwareUpdateProgressBar, QProgressBar::chunk#softwareUpdateProgressBar {
+  border-color: none;
+  border-radius: 7px; }
+
+QProgressBar#softwareUpdateProgressBar {
+  background-color: #1c1c22; }
+
+QProgressBar::chunk#softwareUpdateProgressBar {
+  background-color: #db495b; }
+
+QWidget#qrMacFrame, QWidget#qrDroidFrame {
+  background-color: #fff;
+  border: 1px solid #fff;
+  border-radius: 5px; }
+
+#qrButtons QPushButton {
+  background-color: #6b6863;
+  border: 2px solid #6b6863; }
+
+QPushButton#qrMacButton {
+  background-image: url(./gfx/qr_mac_icon.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  outline: 0; }
+
+QPushButton#qrDroidButton {
+  background-image: url(./gfx/qr_droid_icon.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  outline: 0; }
+
+QPushButton#softwareUpdateRetryButton {
+  color: #ffffff;
+  border: 2px solid #666666;
+  background-color: #26262c;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal; }
+  QPushButton#softwareUpdateRetryButton:hover {
+    background-color: rgba(102, 102, 102, 0.15); }
+  QPushButton#softwareUpdateRetryButton:pressed {
+    background-color: #666666; }
+  QPushButton#softwareUpdateRetryButton:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+QGroupBox, QGroupBox QWidget {
+  border: 0;
+  outline: 0; }
+
+QRadioButton::indicator {
+  border-radius: 7px;
+  height: 10px;
+  width: 10px; }
+
+QRadioButton::indicator::unchecked {
+  border: 2px solid #363636;
+  background-color: none; }
+
+QRadioButton::indicator::checked {
+  border: 2px solid #45b5da;
+  background-color: #45b5da; }
+
+QLabel#softwareUpdateErrorMessage {
+  border-radius: 3px;
+  background-color: rgba(219, 73, 91, 0.2);
+  border: 1px solid rgba(219, 73, 91, 0.4);
+  color: #db495b;
+  font-size: 12px;
+  padding: 20px 10px 20px 10px; }
+
+LoginForm QDialog#nemid {
+  border: 2px solid #363636; }
+
+#moreInfoButton:hover {
+  background-color: #0d0d0d; }
+
+/* Notification widget session start */
+QWidget#notificationWidget {
+  border-radius: 3px;
+  background-color: rgba(219, 73, 91, 0.2);
+  border: 1px solid rgba(219, 73, 91, 0.4);
+  color: #db495b;
+  font-size: 12px;
+  padding: 20px 10px 20px 10px; }
+
+QLabel#errorMessageLabel {
+  font-size: 10px;
+  color: #db495b; }
+
+/* Notification widget session end */
+#loginRegistrationTitle {
+  font-size: 24px;
+  color: #aaaaaa;
+  font-weight: bold;
+  margin-top: 20px; }
+
+QLabel#termsAndConditions {
+  font-size: 14px;
+  color: #aaaaaa; }

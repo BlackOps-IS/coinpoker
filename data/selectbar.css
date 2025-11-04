@@ -1,0 +1,48 @@
+/* theme specific mixins */
+/* global mixins */
+#SelectBar {
+  min-height: 60;
+  max-height: 60;
+  background: #1c1c22;
+  border-top: 1px solid #2c2c32; }
+
+#Button, #NewButton, #DemoButton, #SoonButton, #BetaButton {
+  min-height: 37px;
+  max-height: 37px;
+  min-width: 120px;
+  margin: 6px 0px 6px 0px;
+  font-size: 16px;
+  font-weight: normal;
+  background: #1c1c22;
+  color: #cccccc;
+  padding: 0px 10px;
+  outline: 0;
+  text-transform: none;
+  border-radius: 20px;
+  border: 2px solid #aaaaaa; }
+
+#NewButton {
+  qproperty-badge: url("./gfx/new_icon_badge0.png");
+  qproperty-position: 0; }
+
+#DemoButton {
+  background-image: url(./gfx/demo-icon.png);
+  background-repeat: no-repeat;
+  background-position: top right; }
+
+#SoonButton {
+  background-image: url(./gfx/soon-icon.png);
+  background-repeat: no-repeat;
+  background-position: top right; }
+
+#BetaButton {
+  qproperty-badge: url(./gfx/beta-icon.png);
+  qproperty-position: 0; }
+
+#Button::hover, #NewButton::hover, #DemoButton::hover, #SoonButton::hover, #BetaButton::hover {
+  background-color: #282830; }
+
+#Button::checked, #NewButton::checked, #DemoButton::checked, #SoonButton::checked, #BetaButton::checked {
+  background-color: #db495b;
+  color: #FFFFFF;
+  border: 2px solid transparent; }

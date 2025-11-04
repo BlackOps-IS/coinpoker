@@ -1,0 +1,39 @@
+/* theme specific mixins */
+/* global mixins */
+QWidget {
+  font-size: 12px;
+  min-height: 30;
+  max-height: 30;
+  color: #aaaaaa; }
+
+#PlayerNumber, #TablesNumber, #ToursNumber {
+  margin-top: 3px;
+  margin-left: 3px; }
+
+#PlayerText, #TablesText, #ToursText, #clock {
+  margin-top: 3px; }
+
+#clock {
+  font-weight: bold; }
+
+#PlayerIcon, #TablesIcon, #ToursIcon, #clockIcon {
+  margin-top: 6px;
+  margin-left: 30px;
+  min-width: 11;
+  min-height: 11;
+  max-width: 11;
+  max-height: 11; }
+
+#clockIcon {
+  margin-left: 0px;
+  margin-top: 8px;
+  qproperty-pixmap: url(./gfx/time_small_white.png); }
+
+#PlayerIcon {
+  border-image: url(./gfx/icon_players.png); }
+
+#TablesIcon {
+  border-image: url(./gfx/icon_tables.png); }
+
+#ToursIcon {
+  border-image: url(./gfx/icon_tours.png); }

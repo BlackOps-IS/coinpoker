@@ -1,0 +1,55 @@
+/* theme specific mixins */
+/* global mixins */
+PromotionsDialog {
+  background: rgba(0, 0, 0, 0.5); }
+
+#titleBar {
+  min-height: 39px;
+  background-color: #0F0F14;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px; }
+  #titleBar #titleLabel {
+    margin: 0px 20px;
+    color: #abadb4;
+    font-size: 14px;
+    font-weight: normal; }
+  #titleBar #closeButton {
+    border: none;
+    background: none;
+    background-image: url(./gfx/wc_close_small.png);
+    background-position: center center;
+    background-origin: padding;
+    background-repeat: none; }
+    #titleBar #closeButton:hover {
+      background-image: url(./gfx/wc_close_small_hover.png); }
+
+#body {
+  background-color: #0F0F14; }
+
+#content {
+  background-color: #0F0F14; }
+
+#controls {
+  background-color: #0F0F14; }
+  #controls #pushButton {
+    color: #ffffff;
+    border: 2px solid #C0180C;
+    background-color: #0F0F14;
+    border-radius: 25px;
+    outline: 0;
+    text-transform: normal;
+    background-color: #C0180C;
+    height: 40px;
+    width: 100px;
+    font-size: 14px;
+    font-weight: normal;
+    border-radius: 10px;
+    color: #fefefe;
+    margin: 5px 10px 5px 5px; }
+    #controls #pushButton:hover {
+      background-color: rgba(192, 24, 12, 0.15); }
+    #controls #pushButton:pressed {
+      background-color: #c0180c; }
+    #controls #pushButton:disabled {
+      color: grey;
+      border: 2px solid grey; }

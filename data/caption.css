@@ -1,0 +1,108 @@
+/* theme specific mixins */
+/* global mixins */
+QWidget {
+  font-size: 15px;
+  min-height: 30;
+  max-height: 30; }
+
+QToolTip {
+  border: none;
+  border-radius: 5px;
+  background-color: #2B2D39;
+  color: white;
+  font-size: 14px; }
+
+#WindowCaption {
+  background-color: #1c1c22; }
+
+#WindowCaption:active {
+  background-color: #1c1c22; }
+
+#Caption {
+  color: white;
+  font-size: 15px; }
+
+#AppIcon {
+  min-width: 23;
+  min-height: 23;
+  max-width: 23;
+  max-height: 23; }
+
+QPushButton {
+  width: 24px;
+  min-height: 24px;
+  max-height: 24px;
+  background: none;
+  border: none; }
+
+#ButtonClose {
+  border-image: url(./gfx/wc_close1.png); }
+
+#ButtonMaximize {
+  border-image: url(./gfx/wc_maximize1.png); }
+
+#ButtonMinimize {
+  border-image: url(./gfx/wc_minimize1.png); }
+
+#ButtonRestore {
+  border-image: url(./gfx/wc_restore1.png); }
+
+#ButtonTileTables {
+  border-image: url(./gfx/wc_tile1.png); }
+
+#ButtonCascadeTables {
+  border-image: url(./gfx/wc_cascade1.png); }
+
+#ButtonHandHistory {
+  border-image: url(./gfx/wc_history1.png); }
+
+#ButtonTourLobby {
+  border-image: url(./gfx/wc_tlobby1.png); }
+
+#ButtonMainLobby {
+  border-image: url(./gfx/wc_lobby1.png); }
+
+#ButtonDefaultSize {
+  border-image: url(./gfx/wc_defsize1.png); }
+
+#ButtonBuyin {
+  border-image: url(./gfx/wc_buyin1.png); }
+
+#ButtonRotateRight {
+  border-image: url(./gfx/wc_rotateright1.png); }
+
+#ButtonClose::hover {
+  border-image: url(./gfx/wc_close2.png); }
+
+#ButtonMaximize::hover {
+  border-image: url(./gfx/wc_maximize2.png); }
+
+#ButtonMinimize::hover {
+  border-image: url(./gfx/wc_minimize2.png); }
+
+#ButtonRestore::hover {
+  border-image: url(./gfx/wc_restore2.png); }
+
+#ButtonMainLobby::hover {
+  border-image: url(./gfx/wc_lobby2.png); }
+
+#ButtonTourLobby::hover {
+  border-image: url(./gfx/wc_tlobby2.png); }
+
+#ButtonCascadeTables::hover {
+  border-image: url(./gfx/wc_cascade2.png); }
+
+#ButtonDefaultSize::hover {
+  border-image: url(./gfx/wc_defsize2.png); }
+
+#ButtonHandHistory::hover {
+  border-image: url(./gfx/wc_history2.png); }
+
+#ButtonTileTables::hover {
+  border-image: url(./gfx/wc_tile2.png); }
+
+#ButtonBuyin::hover {
+  border-image: url(./gfx/wc_buyin2.png); }
+
+#ButtonRotateRight::hover {
+  border-image: url(./gfx/wc_rotateright2.png); }

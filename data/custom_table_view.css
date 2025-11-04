@@ -1,0 +1,35 @@
+/* theme specific mixins */
+/* global mixins */
+QTableView {
+  color: black; }
+
+QTableView, QTableView::item, QTableView::item:selected {
+  outline: 0;
+  border: none; }
+
+QTableView::item, QTableView::item:selected {
+  border-bottom: 1px solid #e9e9e9;
+  color: #444b61; }
+
+QHeaderView {
+  background-color: #1c1c22;
+  min-height: 30px;
+  color: #aaaaaa;
+  text-transform: uppercase;
+  font-weight: normal;
+  font-size: 12px; }
+
+CustomHeaderView {
+  qproperty-fontColor: #aaaaaa;
+  qproperty-headerSectionSeparatorColor1: #333339;
+  qproperty-headerSectionSeparatorColor2: #333339; }
+
+QHeaderView::section {
+  border: none;
+  border-right: 20px solid #908D86; }
+
+QHeaderView::down-arrow {
+  image: url(gfx/arrow_down.png); }
+
+QHeaderView::up-arrow {
+  image: url(gfx/arrow_up.png); }

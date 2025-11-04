@@ -1,0 +1,89 @@
+/* theme specific mixins */
+/* global mixins */
+QTreeView {
+  background-color: #303037;
+  border: 0px; }
+
+QHeaderView {
+  background-color: #1c1c22;
+  min-height: 30px;
+  text-transform: uppercase; }
+
+QHeaderView::section {
+  background-color: #1c1c22;
+  border: none;
+  padding-right: 15px;
+  padding-left: 15px;
+  color: #aaaaaa;
+  font-weight: normal; }
+
+QHeaderView::section:horizontal {
+  margin-top: 4px;
+  margin-bottom: 4px;
+  border-style: solid;
+  border-right-color: #333339;
+  border-right-width: 1px; }
+
+QTreeView, QTreeView::item {
+  outline: 0;
+  color: #cccccc;
+  min-height: 30px;
+  background-color: #303037;
+  border-bottom: 1px solid #3f3f45; }
+
+QTableView::item:selected {
+  background-color: #2b2b31;
+  color: #cccccc; }
+
+QTreeView::branch {
+  margin: 0px;
+  padding: 0px; }
+
+QTreeView::branch:has-siblings:!adjoins-item {
+  border: none;
+  border-image: none; }
+
+QTreeView::branch:has-siblings:adjoins-item {
+  border: none;
+  border-image: none; }
+
+QTreeView::branch:!has-children:!has-siblings:adjoins-item {
+  border: none;
+  border-image: none; }
+
+QTreeView::branch:has-children:!has-siblings:closed,
+QTreeView::branch:closed:has-children:has-siblings {
+  border-image: none;
+  image: url(./gfx/tree_branch_close.png);
+  margin: 0px;
+  padding: 0px; }
+
+QTreeView::branch:open:has-children:!has-siblings,
+QTreeView::branch:open:has-children:has-siblings {
+  border-image: none;
+  image: url(./gfx/tree_branch_open.png);
+  margin: 0px;
+  padding: 0px; }
+
+QLabel {
+  font-size: 15px; }
+
+QTreeView::item:hover, QTreeView::item:hover:selected:active {
+  background-color: rgba(255, 255, 255, 0.15); }
+
+QHeaderView::down-arrow {
+  subcontrol-origin: padding;
+  subcontrol-position: center right;
+  padding-right: 5px;
+  image: url(gfx/arrow_down.png); }
+
+QHeaderView::up-arrow {
+  subcontrol-origin: padding;
+  subcontrol-position: center right;
+  padding-right: 5px;
+  image: url(gfx/arrow_up.png); }
+
+TourTickets {
+  qproperty-fontColorActive: #45da84;
+  qproperty-fontColorExpired: #db495b;
+  qproperty-fontColorUsed: #45b5da; }

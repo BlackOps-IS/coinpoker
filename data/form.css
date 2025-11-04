@@ -1,0 +1,17 @@
+/* theme specific mixins */
+/* global mixins */
+#contentScrollArea {
+  margin: 0px;
+  border: none;
+  padding: 0px; }
+
+#contentScrollArea #content {
+  margin: 0px;
+  border: none;
+  background: #26262c; }
+
+#waitWidget {
+  background-color: #26262c; }
+
+QScrollBar {
+  background: #26262c; }

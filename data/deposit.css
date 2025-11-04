@@ -1,0 +1,201 @@
+/* theme specific mixins */
+/* global mixins */
+QPushButton, #fieldsConatainer QComboBox, #fieldsConatainer QComboBox QListView, QLineEdit, QLabel, QRadioButton, QCheckBox {
+  font-size: 20px; }
+
+#fieldsConatainer QPushButton, #fieldsConatainer QComboBox QListView {
+  min-height: 50px; }
+
+#fieldsConatainer QComboBox, #fieldsConatainer QComboBox QListView, #fieldsConatainer QLineEdit, #fieldsConatainer QLabel, #fieldsConatainer QRadioButton, #fieldsConatainer QCheckBox {
+  color: #696961; }
+
+#fieldsConatainer QComboBox QListView {
+  border: 1px solid #dfdfdf; }
+
+#fieldsConatainer QPushButton {
+  border-radius: 5px;
+  color: #fff;
+  outline: 0; }
+
+#fieldsConatainer QPushButton:pressed {
+  padding-top: 2px; }
+
+#fieldsConatainer QLineEdit, #fieldsConatainer QComboBox {
+  min-height: 42px;
+  border-radius: 0px;
+  border-width: 4px;
+  border-image: url(./gfx/input.png) 4px 4px 4px 4px repeat repeat;
+  lineedit-password-character: 8226; }
+
+#fieldsConatainer QComboBox QListView {
+  max-width: 1000px; }
+
+QScrollBar:vertical {
+  border: none;
+  background: #fff;
+  width: 8px;
+  padding-right: 3px; }
+
+QScrollBar:horizontal {
+  border: none; }
+
+QScrollBar::handle:vertical {
+  border-radius: 2px;
+  background-color: #000;
+  min-height: 90px; }
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+  width: 0px;
+  height: 0px; }
+
+QScrollBar::add-page:vertical {
+  background: none; }
+
+#documentsWidget {
+  background-color: #f1f1f1;
+  border: 1px solid #dedede;
+  border-radius: 5px; }
+
+#documentsSubWidget {
+  border-top: 1px solid #dedede; }
+
+#submit {
+  background-color: #0FA051;
+  border: 1px solid #0FA051;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  min-width: 160px;
+  margin-left: 25px;
+  padding-left: 20px;
+  padding-right: 20px; }
+
+#backButton {
+  border-radius: 5px;
+  color: white;
+  min-width: 170px;
+  max-width: 170px;
+  min-height: 39px;
+  font-weight: bold;
+  background-color: #6B6863;
+  border: 1px solid #6B6863;
+  font-size: 16px;
+  font-weight: bold;
+  margin-left: 30px;
+  margin-top: 10px;
+  margin-bottom: 10px; }
+
+#cancel {
+  background-color: #D43B3D;
+  border: 1px solid #D43B3D;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  min-kwidth: 200px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-right: 10px; }
+
+#info {
+  font-size: 20px;
+  color: #696961;
+  min-height: 42px;
+  max-height: 42px;
+  border-radius: 0px;
+  border-width: 4px;
+  border-image: url(./gfx/input.png) 4px 4px 4px 4px repeat repeat; }
+
+#message {
+  font-size: 12px;
+  line-height: 16px;
+  min-height: 42px;
+  color: #6a6862; }
+
+FlowListWithProperMarginsAndSpacing {
+  border: none;
+  padding: 0px;
+  margin: 0px; }
+
+#fieldsConatainer QListView {
+  border: none;
+  padding: 0px;
+  margin: 0px; }
+
+#fieldsConatainer QListView::item {
+  margin-left: 10px;
+  margin-bottom: 10px;
+  min-width: 108px;
+  border: 0px;
+  padding-left: 10px; }
+
+#field_box {
+  min-width: 286px;
+  margin: 0px; }
+
+#field_box_title {
+  min-width: 286px;
+  min-height: 30px;
+  height: 30px;
+  margin-bottom: 8px;
+  padding: 0px;
+  color: #424A5F;
+  font-size: 16px;
+  font-weight: bold;
+  qproperty-alignment: "AlignTop | AlignLeft"; }
+
+#payment_method {
+  min-width: 110px;
+  max-width: 110px;
+  min-height: 50px;
+  max-height: 50px; }
+
+QCheckBox#customer_funds_protection, QLabel#customer_funds_protection {
+  font-size: 16px;
+  color: #696961; }
+
+QLabel#customer_funds_protection {
+  padding-left: 20px;
+  min-width: 600px;
+  qproperty-alignment: "AlignLeft | AlignVCenter"; }
+
+#fieldsConatainer QCheckBox::indicator {
+  height: 30px;
+  width: 30px;
+  background-color: #fff; }
+
+#fieldsConatainer QCheckBox::indicator::unchecked {
+  background: url(./gfx/icon_checkbox.png); }
+
+#fieldsConatainer QCheckBox::indicator::checked {
+  background: url(./gfx/icon_checkbox_checked.png); }
+
+#fieldsConatainer QToolTip {
+  padding: 10px;
+  color: #6A6964;
+  background-color: #FFFFFF;
+  border-radius: 4px;
+  border: 1px solid #CC0F6B; }
+
+QLabel#errorLabel, QLabel#infoLabel {
+  margin: 20px 20px 0 20px;
+  padding: 3px;
+  font-size: 16px;
+  border-radius: 2px; }
+
+QLabel#errorLabel {
+  color: #CA186C;
+  background-color: #EEDAE3;
+  border: 1px solid #EACDDB; }
+
+QLabel#infoLabel {
+  color: #9e6d3b;
+  background-color: #fcf8e3;
+  border: 1px solid #faebcc; }
+
+QLabel#note {
+  font-size: 12px;
+  qproperty-alignment: AlignJustify; }
+
+QWidget#bankItem {
+  color: #DFDFDF;
+  background-color: #CC0F6B; }

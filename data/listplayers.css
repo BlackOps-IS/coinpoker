@@ -1,0 +1,137 @@
+/* theme specific mixins */
+/* global mixins */
+QWidget {
+  font-size: 16px; }
+
+QScrollArea #scrollAreaContent {
+  background-color: #26262c;
+  border: none; }
+
+#ListPlayers {
+  background: #26262c;
+  font-size: 16px;
+  border-left: 1px solid #26262c; }
+
+#HLine {
+  margin: 0 10px;
+  border-bottom: 1px solid #2c2c32; }
+
+#Title {
+  background-color: #1c1c22;
+  color: #aaaaaa;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: left;
+  min-height: 30px;
+  padding-left: 24px; }
+
+#ExpandableLabelDescription {
+  font-size: 12px;
+  color: #aaaaaa;
+  font-weight: bold; }
+
+#ExpandableClickZone {
+  padding: 15px 28px 0px; }
+
+QTableWidget::item {
+  border: none;
+  outline: 0;
+  height: 30px; }
+
+QTableWidget::item:selected {
+  height: 30px;
+  outline: 0;
+  background: transparent; }
+
+#PlayersTable {
+  padding: 25px 30px 5px;
+  outline: 0;
+  border: none;
+  background-color: transparent;
+  alternate-background-color: transparent;
+  color: #cccccc;
+  font-size: 16px; }
+
+#PlayersTable::item {
+  color: #cccccc; }
+
+#PlayersTable::item:selected {
+  height: 30px;
+  outline: 0;
+  background: #26262c;
+  color: #cccccc; }
+
+QHeaderView {
+  border: none;
+  background: transparent; }
+
+QHeaderView::section {
+  border: none;
+  background: transparent;
+  color: #cccccc;
+  text-transform: none;
+  font-weight: bold;
+  font-size: 16px;
+  text-align: left;
+  margin: 0px 6px 0px 3px;
+  height: 30px; }
+
+#SitHereButton {
+  color: #ffffff;
+  border: 2px solid #db495b;
+  background-color: #26262c;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  font-size: 14px;
+  max-height: 24px;
+  border-radius: 12px; }
+  #SitHereButton:hover {
+    background-color: rgba(219, 73, 91, 0.15); }
+  #SitHereButton:pressed {
+    background-color: #db495b; }
+  #SitHereButton:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#ActionButton {
+  color: #ffffff;
+  border: 2px solid #45b5da;
+  background-color: #26262c;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  margin: 15px 30px 15px;
+  font-size: 16px;
+  height: 36px;
+  border-radius: 18px; }
+  #ActionButton:hover {
+    background-color: rgba(69, 181, 218, 0.15); }
+  #ActionButton:pressed {
+    background-color: #45b5da; }
+  #ActionButton:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#ActionButton[ActionType="JoinWaitingList"] {
+  color: #ffffff;
+  border: 2px solid #45da84;
+  background-color: #26262c;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  margin: 15px 30px 15px;
+  font-size: 16px;
+  height: 36px;
+  border-radius: 18px; }
+  #ActionButton[ActionType="JoinWaitingList"]:hover {
+    background-color: rgba(69, 218, 132, 0.15); }
+  #ActionButton[ActionType="JoinWaitingList"]:pressed {
+    background-color: #45da84; }
+  #ActionButton[ActionType="JoinWaitingList"]:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical, QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+  width: 0px;
+  height: 0px; }

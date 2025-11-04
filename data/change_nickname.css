@@ -1,0 +1,21 @@
+QLineEdit {
+  qproperty-alignment: AlignCenter; }
+
+#scrollAreaWidgets, #pleaseWait {
+  background-color: #fff; }
+
+#changeUsername {
+  font-weight: bold;
+  font-size: 22px;
+  color: #434b60; }
+
+#currentUsername {
+  color: #2a3344;
+  font-size: 14px; }
+
+#description {
+  color: #2a3344;
+  font-size: 14px; }
+
+#updateBtn {
+  background-color: #0FA051; }

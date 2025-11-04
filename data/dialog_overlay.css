@@ -1,0 +1,66 @@
+/* theme specific mixins */
+/* global mixins */
+QWidget#DialogOverlay {
+  background: rgba(0, 0, 0, 0.8); }
+
+QFrame#DialogOverlayFrame {
+  border: none;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  background: #26262c;
+  color: black;
+  padding: 27px; }
+
+QLabel#DialogOverlayTitle {
+  font-weight: bold;
+  font-size: 16px;
+  padding: 5px;
+  color: #ffffff; }
+
+#titleFrame {
+  border: none;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  background: #1c1c22;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 16px; }
+
+#cancel {
+  color: #ffffff;
+  border: 2px solid #db495b;
+  background-color: #26262c;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  font-weight: bold; }
+  #cancel:hover {
+    background-color: rgba(219, 73, 91, 0.15); }
+  #cancel:pressed {
+    background-color: #db495b; }
+  #cancel:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#submit {
+  color: #ffffff;
+  border: 2px solid #67c28e;
+  background-color: #26262c;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  font-weight: bold; }
+  #submit:hover {
+    background-color: rgba(103, 194, 142, 0.15); }
+  #submit:pressed {
+    background-color: #67c28e; }
+  #submit:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#DialogOverlayMessage {
+  border-radius: 0;
+  background: #26262c;
+  color: white;
+  padding-left: 27px;
+  border-bottom: 1px solid #414147; }

@@ -1,0 +1,14 @@
+<Packages>
+    <ApplicationName>CoinPoker</ApplicationName>
+    <ApplicationVersion>1.0.0</ApplicationVersion>
+    <Package>
+        <Name>com.coinpoker</Name>
+        <Title>CoinPoker</Title>
+        <Description></Description>
+        <Version>5.19</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2025-11-04</InstallDate>
+        <Size>336716668</Size>
+        <Checkable>true</Checkable>
+    </Package>
+</Packages>

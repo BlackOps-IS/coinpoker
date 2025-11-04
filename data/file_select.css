@@ -1,0 +1,49 @@
+QWidget#titleBar QCheckBox {
+  outline: 0; }
+
+QWidget#titleBar QCheckBox::indicator::unchecked {
+  height: 30px;
+  width: 30px;
+  background: url(./gfx/icon_collapse_open.png); }
+
+QWidget#titleBar QCheckBox::indicator::checked {
+  height: 30px;
+  width: 30px;
+  background: url(./gfx/icon_collapse_close.png); }
+
+QWidget#titleBar QCheckBox::indicator::!enabled {
+  height: 30px;
+  width: 30px;
+  background: url(./gfx/icon_collapse_close.png); }
+
+QWidget#content QLabel {
+  font-size: 18px;
+  background: none; }
+
+QWidget#content QLabel#selectFromFilePath {
+  margin-top: 10px;
+  font-size: 10px; }
+
+#example1 {
+  background: none;
+  border: none;
+  width: 80px;
+  padding: 0;
+  margin: 0px;
+  max-width: 80px; }
+
+#example2 {
+  background: none;
+  border: none;
+  width: 80px;
+  padding: 0;
+  margin: 0px;
+  max-width: 80px; }
+
+#example3 {
+  background: none;
+  border: none;
+  width: 80px;
+  padding: 0;
+  margin: 0px;
+  max-width: 80px; }

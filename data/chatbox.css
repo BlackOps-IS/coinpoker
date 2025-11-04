@@ -1,0 +1,163 @@
+/* theme specific mixins */
+/* global mixins */
+QWidget {
+  border: none;
+  background: #26262c;
+  color: #ffffff;
+  font-size: 14px; }
+
+#ChatNoteName {
+  color: red; }
+
+#ChatEnter {
+  background: #303037;
+  border-radius: 5px;
+  margin: 2px 20px 5px 20px;
+  color: #aaaaaa;
+  outline: 0;
+  padding: 1px 5px; }
+
+#ChatList {
+  outline: 0;
+  margin-left: 20px; }
+
+#ChatDealer {
+  outline: 0;
+  margin-left: 20px; }
+
+#ChatNoteName, #ChatNoteText, #ChatScores, #ChatInfo, #ChatStats {
+  outline: 0;
+  padding: 1px; }
+
+QScrollBar:vertical {
+  border: none;
+  background: #22252E;
+  width: 6px;
+  margin: 0;
+  padding: 0; }
+
+QPushButton {
+  background: transparent;
+  border: none; }
+
+#ChatScores QHeaderView::section, #ChatScoresPlayers QHeaderView::section {
+  border: none;
+  background-color: #1c1c22;
+  color: #ffffff;
+  text-align: left;
+  height: 35px;
+  font-weight: bold;
+  padding-left: 10px; }
+
+#ChatScores, #ChatScoresPlayers {
+  outline: 0;
+  background-color: #26262c;
+  alternate-background-color: #26262c;
+  padding: 0; }
+
+#WebRules {
+  margin-left: 20px; }
+
+QHeaderView {
+  background-color: red;
+  font-weight: normal; }
+
+#ChatScores::item, #ChatScoresPlayers::item {
+  outline: 0;
+  color: #aaaaaa;
+  background-color: #26262c;
+  border-bottom: 1px solid #202026;
+  padding-left: 10px; }
+
+#ChatScores::item:selected, #ChatScoresPlayers::item:selected {
+  outline: 0;
+  color: #aaaaaa;
+  background-color: #222228; }
+
+#Title1, #Title2, #Title3, #Title4, #Title5, #Title6, #Border1 {
+  min-height: 35px;
+  max-height: 35px;
+  background-color: #1c1c22;
+  color: #ffffff;
+  font-weight: normal; }
+
+#Border1, #Border2 {
+  border: 1px solid #18181d; }
+
+#Title1, #Title5, #Title6, #Info6, #ChatEnter, #ChatList, #ChatDealer {
+  border-left: none; }
+
+#Title5, #Title2, #Title4 {
+  padding-left: 20px; }
+
+#Title5 {
+  font-weight: bold; }
+
+#Tournament {
+  border-left: none;
+  padding: 0;
+  margin: 0;
+  background: white;
+  color: black;
+  line-height: 30px; }
+
+#TourLabel1, #TourLabel2, #TourLabel3, #TourLabel4 {
+  background: white;
+  color: #474B54;
+  font-weight: bold;
+  min-height: 25px;
+  max-height: 25px;
+  border: none;
+  padding-left: 20px;
+  padding-right: 15px; }
+
+#TourInfo1, #TourInfo2, #TourInfo3, #TourInfo4 {
+  background: white;
+  color: #474B54;
+  min-height: 25px;
+  max-height: 25px;
+  border: none;
+  padding-right: 10px; }
+
+#ButtonChat, #ButtonDealer, #ButtonRules, #ButtonOptions {
+  font-weight: bold;
+  border: none;
+  color: #ffffff;
+  background: none;
+  height: 28px;
+  margin: 0px;
+  padding: 0px 15px;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px; }
+
+#ButtonChat::checked, #ButtonDealer::checked, #ButtonRules::checked, #ButtonOptions::checked {
+  background: #141418; }
+
+#Options {
+  background: #26262c;
+  color: #ffffff; }
+
+QCheckBox {
+  border: none;
+  background: transparent;
+  color: #aaaaaa;
+  font-size: 15px;
+  height: 25px;
+  margin: 0 0 0 10px;
+  padding: 0; }
+
+QCheckBox::indicator {
+  height: 30px;
+  width: 30px;
+  background-color: #fff; }
+
+QCheckBox::indicator::unchecked {
+  background: url(./gfx/icon_checkbox.png); }
+
+QCheckBox::indicator::checked {
+  background: url(./gfx/icon_checkbox_checked.png); }
+
+QScrollBar {
+  background: #ffffff; }

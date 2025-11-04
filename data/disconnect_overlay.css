@@ -1,0 +1,36 @@
+QWidget#DisconnectOverlay {
+  background: rgba(100, 100, 100, 0.5); }
+
+QFrame#frame {
+  border: none;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  background: #1C1C22;
+  color: white;
+  font-weight: bold;
+  font-size: 16px; }
+
+QLabel#FreezeTitle {
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+  padding: 5px; }
+
+QLabel#FreezeInfo {
+  border-radius: 0;
+  background: #26262C;
+  font-size: 18px;
+  color: white;
+  padding: 27px; }
+
+QFrame#FreezeFrame {
+  border: none;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  background: #303037;
+  color: black; }
+
+QLabel#LabelWait {
+  color: white;
+  padding: 13px;
+  margin: 0px 20px; }

@@ -1,0 +1,85 @@
+/* theme specific mixins */
+/* global mixins */
+#content {
+  background-color: #ffffff; }
+
+#documentsWidget {
+  background-color: #f1f1f1;
+  border: 1px solid #dedede;
+  border-radius: 5px; }
+
+#documentsSubWidget {
+  border-top: 1px solid #dedede; }
+
+QHeaderView {
+  background-color: #1c1c22;
+  border: none; }
+
+QHeaderView::section {
+  background-color: #1c1c22;
+  min-height: 30px;
+  max-height: 30px;
+  border: none;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: bold;
+  text-transform: uppercase; }
+
+QTableView {
+  padding: 0px;
+  margin: 0px;
+  border: none;
+  gridline-color: gray;
+  color: #65645F;
+  font-size: 13px;
+  font-weight: normal;
+  qproperty-alignment: AlignVCenter;
+  background-color: #ffffff;
+  alternate-background-color: #ffffff; }
+
+QTableView::item {
+  min-height: 50px;
+  max-height: 50px;
+  border-bottom: 1px solid #E8E9ED;
+  qproperty-alignment: AlignHCenter; }
+
+QTableView::indicator {
+  color: #b1b1b1;
+  background-color: #323232;
+  border: none;
+  border-radius: 1px;
+  width: 0px;
+  qproperty-alignment: AlignVCenter; }
+
+#HistoryRows QScrollBar {
+  border: none;
+  width: 8px;
+  padding: 0px;
+  margin: 0px; }
+
+#HistoryRows QScrollBar:vertical {
+  border: none;
+  width: 8px;
+  margin: 0px;
+  padding-right: 3px; }
+
+#HistoryRows QScrollBar::handle:vertical {
+  padding: 0px;
+  border-radius: 2px;
+  background-color: #000;
+  min-height: 30px; }
+
+QPushButton#DateButton:pressed, QPushButton#DateButton:checked, QPushButton#DateButton:hover {
+  color: #ffffff;
+  background-color: #26262c; }
+
+QPushButton#DateButton {
+  font-size: 15px;
+  min-height: 50px;
+  min-width: 250px;
+  background: #ffffff;
+  font-weight: bold;
+  color: #464c64;
+  border: 0;
+  border-right: 1px solid #f0f0f0;
+  outline: 0; }

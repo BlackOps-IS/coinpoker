@@ -1,0 +1,16 @@
+WebReplayer {
+  background-color: #2c2c32;
+  border: 3px solid; }
+
+WebReplayer[is_active=true] {
+  border-color: #1c1c22; }
+
+WebReplayer[is_active=false] {
+  border-color: #1c1c22; }
+
+QWebEngineView {
+  background: #2c2c32; }
+
+Spinner {
+  color: #e9485c;
+  qproperty-spinner_color: gray; }

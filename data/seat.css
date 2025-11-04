@@ -1,0 +1,51 @@
+QWidget {
+  font-family: "Proxima Nova Cn Rg";
+  font-size: 12px; }
+
+QPushButton {
+  color: #f8f8f8;
+  border: 1px solid #9A3E0F;
+  background: qlineargradient(x1:0, x2:0, y1:0, y2:1, stop:0 #EF6723, stop:1 #9A3E0F);
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: bold; }
+
+QPushButton::hover {
+  color: white;
+  border: 1px solid black;
+  background: qlineargradient(x1:0, x2:0, y1:0, y2:1, stop:0 #EF6723, stop:1 #AA4E1F); }
+
+QPushButton::pressed {
+  color: #f0f0f0;
+  background-color: #9A3E0F;
+  padding-top: 1px; }
+
+QPushButton::disabled {
+  color: transparent;
+  etch-disabled-text: red;
+  border: 1px solid rgba(0, 0, 0, 0.4);
+  background: qlineargradient(x1:0, x2:0, y1:0, y2:1, stop:0 rgba(128,128,128,0.4), stop:0.5 rgba(64,64,64,0.4), stop:1 rgba(20,20,20,0.4));
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: bold; }
+
+#PlayerName {
+  color: white;
+  font-weight: normal; }
+
+#PlayerStack {
+  color: white;
+  font-weight: bold; }
+
+#PlayerAction {
+  color: orange;
+  font-weight: bold; }
+
+#PlayerTime {
+  border: none;
+  background-image: url(./gfx/clock.png);
+  background-repeat: none;
+  background-origin: content;
+  color: white;
+  font-weight: bold;
+  left-margin: 24px; }

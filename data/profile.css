@@ -1,0 +1,88 @@
+/* theme specific mixins */
+/* global mixins */
+#documentsWidget {
+  background-color: #f1f1f1;
+  border: 1px solid #dedede;
+  border-radius: 5px; }
+
+#documentsSubWidget {
+  border-top: 1px solid #dedede; }
+
+QLabel, QPushButton {
+  font-size: 16px; }
+
+QLineEdit, QPushButton {
+  border-radius: 5px; }
+
+QLineEdit {
+  border: 1px solid #dfdfdf;
+  background-color: #ffffff; }
+
+QPushButton {
+  background-color: #0fa051;
+  color: #fff;
+  font-weight: bold; }
+
+QLabel {
+  color: #444b5d;
+  font-size: 18px;
+  font-weight: normal; }
+
+#propertyBlockWidget QLabel {
+  color: #444b5d;
+  font-size: 18px;
+  font-weight: bold; }
+
+#propertyBlockWidget #value {
+  color: #CF0C6A;
+  font-size: 18px;
+  font-weight: bold; }
+
+#propertyBlockWidget QWidget {
+  border-bottom: 1px solid #e8e9ed; }
+
+QWidget#propertyBlockItem {
+  border-top: 1px solid #e8e9ed; }
+
+#submit {
+  padding-left: 20px;
+  padding-right: 20px;
+  min-width: 200px;
+  background-color: #6b6863; }
+
+#documentsWidget #password {
+  min-width: 200px; }
+
+#documentsTitle {
+  margin-bottom: 16px;
+  color: #444b5d;
+  font-size: 18px;
+  text-transform: none;
+  font-weight: bold; }
+
+#changePassword {
+  border-radius: 5px;
+  background-color: #6B6863;
+  border: 1px solid #6B6863;
+  color: white;
+  font-weight: bold; }
+
+#changePasswordFields {
+  min-width: 200px; }
+
+#changePasswordFields QLineEdit {
+  background-color: #ffffff; }
+
+#place_holder, #place_holder_label {
+  background: none;
+  margin-left: 10px;
+  margin-right: 10px;
+  border: 0px;
+  color: #6B6861;
+  font-size: 18px;
+  font-weight: normal; }
+
+#changeAvatar {
+  background-color: #6b6863;
+  border: 1px solid #6b6863;
+  font-weight: bold; }

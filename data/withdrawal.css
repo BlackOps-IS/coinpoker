@@ -1,0 +1,177 @@
+/* theme specific mixins */
+/* global mixins */
+QLineEdit {
+  background-color: #ffffff;
+  padding: 0px 5px; }
+
+#submit {
+  background-color: #0FA051;
+  border: 1px solid #0FA051;
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+  min-width: 286px; }
+
+#confirm {
+  background-color: #0FA051;
+  border: 1px solid #0FA051;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  min-width: 205px;
+  margin-top: 25px;
+  margin-right: 30px;
+  margin-bottom: 20px; }
+
+QLabel#withdrawal_confirm {
+  max-height: 30px;
+  color: #434b60;
+  font-size: 20px;
+  font-weight: bold;
+  qproperty-alignment: AlignLeft;
+  margin-top: 30px;
+  margin-left: 30px;
+  margin-bottom: 20px; }
+
+#cancel {
+  background-color: #D43B3D;
+  border: 1px solid #D43B3D;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  min-width: 205px;
+  margin-top: 25px;
+  margin-right: 30px;
+  margin-bottom: 20px;
+  border: 2px solid #D43B3D; }
+
+#info_label {
+  background-color: #F1F1F1;
+  border: 1px solid #DFDFDF;
+  border-radius: 5px;
+  min-height: 50px;
+  qproperty-alignment: AlignCenter; }
+
+#message {
+  font-size: 12px;
+  line-height: 16px;
+  min-height: 42px;
+  color: #6a6862; }
+
+QListView {
+  background-color: white;
+  border: none;
+  min-width: 200px; }
+
+QListView::item {
+  min-width: 128px; }
+
+#field_box {
+  margin: 0px; }
+
+#field_box_title {
+  min-height: 30px;
+  height: 30px;
+  margin-bottom: 8px;
+  padding: 0px;
+  color: #424A5F;
+  font-size: 16px;
+  font-weight: bold;
+  qproperty-alignment: "AlignTop | AlignLeft"; }
+
+#amount {
+  min-width: 286px;
+  margin: 0px; }
+
+#id {
+  min-width: 286px;
+  margin: 0px;
+  padding: 0px 5px;
+  background-color: #ffffff; }
+
+#header {
+  background-color: #908D86;
+  min-height: 30px;
+  max-height: 30px; }
+
+#header QLabel {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: normal;
+  min-width: 168px;
+  width: 168px;
+  qproperty-alignment: AlignVCenter; }
+
+#row {
+  padding-left: 0px;
+  padding-right: 0px;
+  height: 50px;
+  min-height: 50px;
+  border-bottom: 1px solid #E8E9ED;
+  background-color: #ffffff; }
+
+#row QLabel {
+  color: #6A6964;
+  font-size: 14px;
+  font-weight: normal;
+  min-width: 168px;
+  width: 168px;
+  qproperty-alignment: AlignVCenter; }
+
+#row #fee_value {
+  min-width: 100px;
+  width: 100px; }
+
+#row #full_price_value {
+  min-width: 110px;
+  width: 110px; }
+
+#header #fee_title {
+  min-width: 110px;
+  width: 110px; }
+
+#header #full_price_title {
+  min-width: 100px;
+  width: 100px; }
+
+QComboBox#id {
+  min-width: 240px; }
+
+QComboBox#id QLineEdit {
+  qproperty-alignment: AlignCenter;
+  border: none;
+  background-color: rgba(255, 255, 255, 0); }
+
+QComboBox#id QLineEdit {
+  border-image: none; }
+
+QComboBox#id QLabel {
+  margin-left: 24px;
+  margin-right: 24px; }
+
+QComboBox#id::drop-down {
+  width: 40px;
+  background: transparent; }
+
+QComboBox#id::down-arrow {
+  image: url(gfx/arrow_down_dark.png); }
+
+QRadioButton::indicator {
+  border-radius: 0px;
+  height: 30px;
+  width: 30px;
+  margin-left: 20px; }
+
+QRadioButton::indicator::unchecked {
+  background: url(./gfx/icon_radio.png); }
+
+QRadioButton::indicator::checked {
+  background: url(./gfx/icon_radio_checked.png); }
+
+QLabel#info {
+  font-size: 12px;
+  qproperty-alignment: AlignJustify; }
+
+QLabel#note {
+  font-size: 12px;
+  qproperty-alignment: AlignJustify; }

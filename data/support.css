@@ -1,0 +1,96 @@
+/* theme specific mixins */
+/* global mixins */
+#SupportForm {
+  background-color: #26262c; }
+
+QLabel#support_text, QLabel#support_text_additional {
+  color: #aaaaaa;
+  padding: 0px;
+  margin-left: 0px;
+  margin-right: 0px;
+  margin-top: 20px;
+  font-size: 14px;
+  qproperty-alignment: AlignJustify; }
+
+QLabel#contacts_title {
+  padding-left: 6px;
+  color: #cccccc;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: none;
+  qproperty-alignment: AlignLeft; }
+
+QLabel#text_title {
+  padding: 0px;
+  max-height: 30px;
+  color: #cccccc;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: none;
+  qproperty-alignment: AlignLeft; }
+
+QLineEdit, QTextEdit, QComboBox {
+  background-color: #303037;
+  border-radius: 25px;
+  border: 2px solid #666666;
+  border-image: none;
+  padding: 0px 20px 0px 20px;
+  color: #cccccc;
+  font-weight: normal;
+  font-size: 21px; }
+
+QLineEdit {
+  qproperty-alignment: "AlignCenter"; }
+
+QLabel {
+  color: #444b5d; }
+
+QComboBox::drop-down {
+  width: 40px;
+  background: transparent; }
+
+QComboBox::down-arrow {
+  image: url(gfx/arrow_down_dark.png); }
+
+QComboBox QAbstractItemView {
+  background-color: #303037; }
+
+#submit {
+  color: #ffffff;
+  border: 2px solid #db495b;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  padding-left: 10px;
+  padding-right: 10px;
+  min-width: 130px;
+  font-size: 17px; }
+  #submit:hover {
+    background-color: rgba(219, 73, 91, 0.15); }
+  #submit:pressed {
+    background-color: #db495b; }
+  #submit:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#backToLoginBtn {
+  color: #ffffff;
+  border: 2px solid #db495b;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  padding-left: 20px;
+  padding-right: 20px;
+  font-size: 17px; }
+  #backToLoginBtn:hover {
+    background-color: rgba(219, 73, 91, 0.15); }
+  #backToLoginBtn:pressed {
+    background-color: #db495b; }
+  #backToLoginBtn:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#gambling_machine_number {
+  margin: 20px 0px 10px 0px; }

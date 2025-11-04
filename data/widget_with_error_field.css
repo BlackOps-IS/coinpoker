@@ -1,0 +1,22 @@
+WidgetWithErrorField#errorField QLineEdit[error="true"], WidgetWithErrorField#errorField QComboBox[error="true"] {
+  border-radius: 0px;
+  border-width: 4px;
+  border-image: url(./gfx/input_error.png) 4px 4px 4px 4px repeat repeat;
+  border-bottom: none; }
+
+WidgetWithErrorField#errorField QLabel#errorLabel {
+  margin-top: 5px;
+  color: #cb3450;
+  font-size: 11px;
+  background-color: none;
+  qproperty-alignment: AlignCenter; }
+
+WidgetWithErrorField#errorField QWidget#overlay[valid="1"] {
+  background-image: url(./gfx/icon_input_ok.png);
+  background-repeat: none;
+  background-position: top right; }
+
+WidgetWithErrorField#errorField QWidget#overlay[valid="2"] {
+  background-image: url(./gfx/icon_input_bad.png);
+  background-repeat: none;
+  background-position: top right; }

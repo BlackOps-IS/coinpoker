@@ -1,0 +1,176 @@
+/* theme specific mixins */
+/* global mixins */
+QWidget {
+  outline: 0;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #26262c; }
+
+#Header {
+  border: none;
+  background: #1c1c22;
+  border-top-right-radius: 5px;
+  color: #ffffff; }
+
+#Body {
+  border: none;
+  background: #26262c;
+  color: black; }
+
+#headerbutton {
+  color: #ffffff;
+  background: transparent;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
+  margin: 2px; }
+
+#headerbutton::checked {
+  background: #131317; }
+
+#headerbuttonToggle {
+  border: none;
+  background: transparent;
+  background-image: url(./gfx/arrow_down.png);
+  background-repeat: no-repeat;
+  background-position: center; }
+
+#headerbuttonToggle::checked {
+  border: none;
+  background: transparent;
+  background-image: url(./gfx/arrow_up.png);
+  background-repeat: no-repeat;
+  background-position: center; }
+
+#ChatList {
+  outline: 0;
+  border: none;
+  background: #26262c;
+  color: #aaaaaa;
+  padding-left: 15px; }
+
+#ChatEnter {
+  outline: 0;
+  border: none;
+  color: #aaaaaa;
+  background: #303037;
+  margin: 1px 8px;
+  padding: 0 7px;
+  border-radius: 4px; }
+
+#DealerText {
+  outline: 0;
+  border: none;
+  background: #26262c;
+  color: #aaaaaa;
+  padding-left: 15px; }
+
+#NoteName {
+  outline: 0;
+  border-radius: 6px;
+  color: #aaa;
+  background: #43434c;
+  margin: 1px 1px 1px 1px;
+  padding: 2px 6px; }
+
+#NoteText {
+  outline: 0;
+  border: none;
+  color: #aaaaaa;
+  background: transparent;
+  padding-left: 15px; }
+
+#ChatInfo {
+  outline: 0;
+  border: none;
+  color: #aaaaaa;
+  background: #26262c;
+  padding-left: 15px; }
+
+#ChatOption > QLabel {
+  color: #aaaaaa; }
+
+QCheckBox {
+  border: none;
+  background: transparent;
+  color: #aaaaaa;
+  height: 20px;
+  margin: 0 0 0 10px;
+  padding: 0; }
+
+QCheckBox::indicator {
+  border: none;
+  height: 20px;
+  width: 20px;
+  background-color: #fff; }
+
+QCheckBox::indicator::unchecked {
+  background: url(./gfx/icon_checkbox20.png); }
+
+QCheckBox::indicator::checked {
+  background: url(./gfx/icon_checkbox20_checked.png); }
+
+QComboBox QAbstractItemView {
+  selection-background-color: #000;
+  background-color: #2c2c32;
+  border-width: 1px;
+  padding: 5px 0px 5px 0px;
+  border-style: solid;
+  border-color: #4d4d4d;
+  border-radius: 6px;
+  color: #aaaaaa;
+  selection-color: #ffffff; }
+
+QComboBox::drop-down {
+  outline: 0;
+  border: 0; }
+
+#TourInfoName {
+  background: #26262c;
+  color: #aaaaaa;
+  font-weight: bold;
+  border: none; }
+
+#TourInfoValue {
+  background: #26262c;
+  color: #aaaaaa;
+  font-weight: normal;
+  border: none; }
+
+#TourInfoContent {
+  background: #26262c; }
+
+QFrame {
+  border: 0;
+  outline: 0; }
+
+#RngTab QPushButton {
+  color: #ffffff;
+  border: 2px solid #0FA051;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  padding: 2px 8px;
+  font-size: 18px;
+  height: 30px;
+  border-radius: 9px; }
+  #RngTab QPushButton:hover {
+    background-color: rgba(15, 160, 81, 0.15); }
+  #RngTab QPushButton:pressed {
+    background-color: #0fa051; }
+  #RngTab QPushButton:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#RngTab QLabel {
+  color: #fff;
+  font-size: 20px; }
+
+#RngTab QLineEdit {
+  background: #303037;
+  color: #8d8d8f;
+  font-size: 20px; }

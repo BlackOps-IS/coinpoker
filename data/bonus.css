@@ -1,0 +1,192 @@
+/* theme specific mixins */
+/* global mixins */
+#submit {
+  background-color: #0FA051;
+  border: 1px solid #0FA051;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  min-width: 260px;
+  padding-left: 10px;
+  padding-right: 10px; }
+
+#bonus_code {
+  margin-right: 40px;
+  max-width: 285px; }
+
+#fields QWidget {
+  font-weight: bold;
+  margin-right: 40px;
+  max-width: 285px; }
+
+#loadMoreButton {
+  border-radius: 5px;
+  background-color: #6B6863;
+  border: 1px solid #6B6863;
+  color: white;
+  font-weight: bold;
+  min-width: 200px;
+  margin: 30px; }
+
+QListView {
+  border: none; }
+
+QListView::item {
+  min-width: 108px; }
+
+QTreeView::item {
+  border: none;
+  border-bottom: 1px solid #E8E9ED;
+  min-height: 50px;
+  width: 130px;
+  margin: 0px;
+  padding: 0px; }
+
+QTreeView::branch {
+  margin: 0px;
+  padding: 0px; }
+
+QTreeView::branch:has-children:!has-siblings:closed,
+QTreeView::branch:closed:has-children:has-siblings {
+  border-image: none;
+  image: url(./gfx/icon_collapse_open.png);
+  margin: 0px;
+  padding: 0px; }
+
+QTreeView::branch:open:has-children:!has-siblings,
+QTreeView::branch:open:has-children:has-siblings {
+  border-image: none;
+  image: url(./gfx/icon_collapse_close.png);
+  margin: 0px;
+  padding: 0px; }
+
+#header {
+  background-color: #1c1c22;
+  min-height: 30px;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-weight: bold; }
+
+#header QLabel {
+  color: White;
+  font-size: 10px;
+  font-weight: bold;
+  min-width: 130px;
+  max-width: 130px;
+  width: 130px;
+  qproperty-alignment: AlignVCenter; }
+
+#header #title {
+  min-width: 220px; }
+
+#bonus #title {
+  color: #434B5E;
+  font-size: 14px;
+  font-weight: normal;
+  min-width: 220px;
+  max-width: 220px;
+  qproperty-alignment: AlignVCenter; }
+
+#bonus {
+  height: 50px;
+  min-height: 50px;
+  border-bottom: 1px solid #E8E9ED; }
+
+#bonus QLabel {
+  color: #65645F;
+  font-size: 13px;
+  font-weight: normal;
+  min-width: 130px;
+  max-width: 130px;
+  qproperty-alignment: AlignVCenter; }
+
+#bonus #statusLabel {
+  color: #65645F;
+  font-size: 13px;
+  font-weight: bold;
+  min-width: 130px;
+  max-width: 130px;
+  qproperty-alignment: AlignVCenter; }
+
+#release {
+  height: 50px;
+  min-height: 50px;
+  background-color: #F1F1F1;
+  border-bottom: 1px solid #E8E9ED; }
+
+#release QLabel {
+  color: #65645F;
+  font-size: 13px;
+  font-weight: normal;
+  min-width: 130px;
+  width: 130px;
+  qproperty-alignment: AlignVCenter; }
+
+#content {
+  border-top: 1px solid #ffffff;
+  background-color: #ffffff; }
+
+#bonus #check {
+  height: 30px;
+  width: 30px;
+  max-width: 30px;
+  outline: 0;
+  border: none;
+  margin-left: 30px;
+  margin-right: 20px;
+  padding: 0px;
+  background: none;
+  background-image: none; }
+
+#bonus #check::indicator {
+  height: 30px;
+  width: 30px;
+  outline: 0;
+  border: none;
+  padding: 0px;
+  background: none;
+  image: none; }
+
+#bonus #check::indicator::unchecked {
+  background-image: url(./gfx/icon_collapse_open.png); }
+
+#bonus #check::indicator::checked {
+  background-image: url(./gfx/icon_collapse_close.png); }
+
+#progress {
+  margin-left: 80px;
+  margin-right: 147px;
+  color: transparent;
+  min-width: 460px;
+  padding: 0px;
+  max-height: 10px;
+  min-height: 10px; }
+
+#progress:horizontal {
+  border: 1px solid #0FA051;
+  border-radius: 5px;
+  background: white; }
+
+#progress::chunk:horizontal {
+  background: #0FA051; }
+
+#field_box {
+  margin: 0px; }
+
+#field_box_title {
+  min-height: 30px;
+  max-height: 30px;
+  margin-bottom: 8px;
+  padding: 0px;
+  color: #424A5F;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: none;
+  qproperty-alignment: "AlignTop | AlignLeft"; }
+
+QLineEdit {
+  background-color: #ffffff;
+  selection-background-color: darkgray;
+  qproperty-alignment: AlignCenter;
+  padding-left: 10px;
+  padding-right: 10px; }

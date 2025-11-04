@@ -1,0 +1,114 @@
+QWidget {
+  background-color: #1c1c22; }
+
+QLabel#lblButton1, #lblButton2, #lblButton3, #lblButton4 {
+  color: #45b5da;
+  border: 2px solid #45b5da;
+  background-color: transparent;
+  border-radius: 20px;
+  outline: 0;
+  text-transform: normal; }
+
+QLabel#lblPreflop, #lblPostflop {
+  color: #d2d2d2;
+  background-color: transparent;
+  font: 14pt;
+  text-transform: normal; }
+
+QComboBox {
+  /*min-width: 120px;*/
+  /*max-width: 120px;*/
+  min-height: 40px;
+  border-radius: 20px;
+  border: 0px solid #666666;
+  border-image: none;
+  background-color: #303038;
+  padding-left: 40px;
+  text-align: center;
+  color: darkgray; }
+
+QComboBox QListView {
+  max-width: 1000px;
+  color: darkgray;
+  text-align: center; }
+
+QComboBox::drop-down {
+  width: 40px;
+  border: none; }
+
+QComboBox::down-arrow {
+  image: url(./gfx/arrow_down.png); }
+
+QSpinBox {
+  /*min-width: 160px; */
+  /*max-width: 160px;*/
+  min-height: 40px;
+  border-radius: 20px;
+  border: 0px solid #666666;
+  border-image: none;
+  background-color: #303038;
+  color: darkgray;
+  margin-left: 10px;
+  /* make room for the arrows */
+  margin-right: 10px;
+  /* make room for the arrows */ }
+
+QSpinBox::up-button {
+  subcontrol-origin: border;
+  subcontrol-position: right;
+  /* position at the top right corner */
+  width: 12px;
+  /* 16 + 2*1px border-width = 15px padding + 3px parent border */
+  height: 12px;
+  border-image: url(./gfx/spinbox_plus.png) 0;
+  border-width: 18px;
+  border-top-width: 0;
+  border-bottom-width: 0; }
+
+QSpinBox::down-button {
+  subcontrol-origin: border;
+  subcontrol-position: left;
+  /* position at bottom right corner */
+  width: 12px;
+  height: 12px;
+  border-image: url(./gfx/spinbox_minus.png) 0;
+  border-width: 18px;
+  border-top-width: 0;
+  border-bottom-width: 0; }
+
+QDoubleSpinBox {
+  /*min-width: 160px; */
+  /*max-width: 160px;*/
+  min-height: 40px;
+  border-radius: 20px;
+  border: 0px solid #666666;
+  border-image: none;
+  background-color: #303038;
+  color: darkgray;
+  margin-left: 10px;
+  /* make room for the arrows */
+  margin-right: 10px;
+  /* make room for the arrows */ }
+
+QDoubleSpinBox::up-button {
+  subcontrol-origin: border;
+  subcontrol-position: right;
+  /* position at the top right corner */
+  width: 12px;
+  /* 16 + 2*1px border-width = 15px padding + 3px parent border */
+  height: 12px;
+  border-image: url(./gfx/spinbox_plus.png) 0;
+  border-width: 18px;
+  border-top-width: 0;
+  border-bottom-width: 0; }
+
+QDoubleSpinBox::down-button {
+  subcontrol-origin: border;
+  subcontrol-position: left;
+  /* position at bottom right corner */
+  width: 12px;
+  height: 12px;
+  border-image: url(./gfx/spinbox_minus.png) 0;
+  border-width: 18px;
+  border-top-width: 0;
+  border-bottom-width: 0; }

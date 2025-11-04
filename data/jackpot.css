@@ -1,0 +1,47 @@
+#tableJackpotCounter {
+	background: qlineargradient(y1:0, y2:1, stop: 0 #151519, stop: 0.5 #47474d, stop:1 #151519);
+}
+
+#tableJackpotCounter {
+	border: 1px solid #db495b;
+	border-radius: 15px;
+}
+
+CoinpokerJackpotCounter {
+	qproperty-shadowColor: #db495b;
+}
+
+#tableJackpotCounter QLabel[type="space"] {
+	max-width: 9px;
+	background-color: transparent;
+}
+
+#prefix {
+	color: #db495b;
+	background-image: url(./gfx/bbj.png);
+	background-repeat: none;
+	background-position: center canter;
+	min-width: 36px;
+	padding-right: 4px;
+	margin-bottom: 1px;
+}
+
+#tableJackpotCounter QLabel[type="currency"] {
+    font-size: 9px;
+    font-weight: bold;
+    border: none;
+    padding-right: 5px;
+    color: #db495b;
+    background-color: transparent;
+}
+
+#tableJackpotCounter QLabel[type="line"] {
+	border-right: 1px solid #1c1c22;
+	min-width: 0px;
+	max-width: 0px;
+	background-color: red;
+}
+
+#tableJackpotCounterContainer {
+	background-color: transparent;
+}

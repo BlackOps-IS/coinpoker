@@ -1,0 +1,50 @@
+/* theme specific mixins */
+/* global mixins */
+QPushButton {
+  font-size: 14px;
+  min-height: 30px; }
+
+QLabel {
+  font-size: 13px;
+  color: #cccccc; }
+
+QLabel#lblTitle {
+  color: grey; }
+
+QLabel#lblHR {
+  background: #414147; }
+
+QPushButton#btnOK {
+  color: #ffffff;
+  border: 2px solid #42c87c;
+  background-color: transparent;
+  border-radius: 15px;
+  outline: 0;
+  text-transform: normal; }
+
+QPushButton#btnOK:hover {
+  background-color: rgba(66, 200, 124, 0.15); }
+
+QPushButton#btnOK:pressed {
+  background-color: #42c87c; }
+
+QPushButton#btnCheckout {
+  color: #ffffff;
+  border: 2px solid #45b5da;
+  background-color: transparent;
+  border-radius: 15px;
+  outline: 0;
+  text-transform: normal; }
+
+QPushButton#btnCheckout:hover {
+  background-color: rgba(69, 181, 218, 0.15); }
+
+QPushButton#btnCheckout:pressed {
+  background-color: #45b5da; }
+
+QPushButton:disabled {
+  color: grey;
+  border: 2px solid grey; }
+
+QPushButton:pressed {
+  padding-top: 2px; }

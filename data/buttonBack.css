@@ -1,0 +1,11 @@
+QPushButton#backButton {
+  background-image: url(./gfx/button_back.png); }
+
+QPushButton#backButton:flat {
+  border: none; }
+
+QPushButton#backButton:hover {
+  background-image: url(./gfx/button_back_hover.png); }
+
+QPushButton#backButton:pressed {
+  background-image: url(./gfx/button_back_active.png); }

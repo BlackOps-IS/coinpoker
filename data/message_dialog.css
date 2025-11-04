@@ -1,0 +1,79 @@
+/* theme specific mixins */
+/* global mixins */
+QLineEdit {
+  background-color: #303037;
+  border-radius: 25px;
+  border: 2px solid #666666;
+  border-image: none;
+  padding: 0px 20px 0px 20px;
+  color: #cccccc;
+  font-weight: normal;
+  font-size: 21px; }
+
+QLineEdit {
+  qproperty-alignment: "AlignCenter"; }
+
+QWidget#MessageDialogForm {
+  background: rgba(0, 0, 0, 0.75); }
+
+#titleBar {
+  background-color: #1c1c22;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px; }
+
+#content {
+  background-color: #26262c;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px; }
+
+#titleBar #titleLabel {
+  color: #fefefe;
+  font-size: 18px;
+  font-weight: bold; }
+
+#titleBar #closeButton {
+  background: none;
+  border: none;
+  background-image: url(./gfx/icon_close.png);
+  background-position: center center;
+  background-origin: padding;
+  background-repeat: none; }
+
+#content QLabel {
+  color: #aaaaaa;
+  font-size: 16px;
+  font-weight: bold; }
+
+#ActionButton {
+  height: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  border: 2px solid #67c28e;
+  background-color: #26262c;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  margin: 0 5 0 5; }
+  #ActionButton:hover {
+    background-color: rgba(103, 194, 142, 0.15); }
+  #ActionButton:pressed {
+    background-color: #67c28e; }
+  #ActionButton:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#ActionButton[actionId="1"], #ActionButton[actionId="4"], #ActionButton[actionId="5"] {
+  color: #ffffff;
+  border: 2px solid #db495b;
+  background-color: #26262c;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal; }
+  #ActionButton[actionId="1"]:hover, #ActionButton[actionId="4"]:hover, #ActionButton[actionId="5"]:hover {
+    background-color: rgba(219, 73, 91, 0.15); }
+  #ActionButton[actionId="1"]:pressed, #ActionButton[actionId="4"]:pressed, #ActionButton[actionId="5"]:pressed {
+    background-color: #db495b; }
+  #ActionButton[actionId="1"]:disabled, #ActionButton[actionId="4"]:disabled, #ActionButton[actionId="5"]:disabled {
+    color: grey;
+    border: 2px solid grey; }

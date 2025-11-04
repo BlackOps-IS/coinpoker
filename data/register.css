@@ -1,0 +1,216 @@
+#RegisterForm {
+  background-color: White; }
+
+#RegisterForm #scrollAreaWidgetContents {
+  background-color: White; }
+
+#bottomPart {
+  background-color: #f1f1f1; }
+
+#stageTitle {
+  font-weight: bold;
+  color: #434b60;
+  font-size: 22px; }
+
+#raw_title {
+  font-weight: normal;
+  color: #434b60;
+  font-size: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  min-width: 685px;
+  max-width: 9999px; }
+
+#raw {
+  qproperty-alignment: AlignVCenter; }
+
+#raw_icon {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  height: 60px;
+  min-height: 60px;
+  min-width: 685px;
+  max-width: 9999px;
+  background-image: url(./gfx/mail.png);
+  background-position: center center;
+  background-repeat: none; }
+
+#upload_files_message {
+  font-weight: normal;
+  color: #434b60;
+  font-size: 20px;
+  min-width: 685px;
+  max-width: 9999px; }
+
+#upload_files_notes {
+  font-weight: normal;
+  color: #434b60;
+  font-size: 16px;
+  min-width: 685px;
+  max-width: 9999px;
+  qproperty-alignment: AlignLeft; }
+
+QLineEdit, QDateEdit, QLabel, QComboBox QLabel, QDateEdit QLabel, QLineEdit QLabel {
+  qproperty-alignment: AlignCenter;
+  background-color: #fff; }
+
+QDateEdit, #RegisterForm #content QGroupBox {
+  min-width: 320px;
+  max-width: 320px; }
+
+QLineEdit, QComboBox {
+  min-width: 312px;
+  max-width: 312px; }
+
+QComboBox QLineEdit {
+  qproperty-alignment: AlignCenter;
+  border: none;
+  min-width: 272px;
+  background-color: rgba(255, 255, 255, 0); }
+
+QComboBox QLineEdit {
+  border-image: none; }
+
+QComboBox QLabel {
+  margin-left: 24px;
+  margin-right: 24px; }
+
+QPushButton {
+  font-weight: bold; }
+
+QPushButton#backButton {
+  background-color: #6b6863;
+  background-image: url(./gfx/icon_button_back.png);
+  background-position: left center;
+  background-origin: padding;
+  background-repeat: none;
+  padding-left: 60px;
+  padding-right: 10px; }
+
+QPushButton#nextButton {
+  background-color: #ca186c;
+  background-image: url(./gfx/icon_button_next.png);
+  background-position: right center;
+  background-origin: padding;
+  background-repeat: none;
+  padding-left: 10px;
+  padding-right: 60px; }
+
+#bottomPart QGroupBox QWidget, QRadioButton {
+  outline: 0; }
+
+QGroupBox {
+  border: 0; }
+
+#RegisterForm #content QRadioButton::indicator {
+  border-radius: 17px;
+  height: 30px;
+  width: 30px; }
+
+#bottomPart QRadioButton::indicator {
+  border-radius: 7px;
+  height: 10px;
+  width: 10px; }
+
+#RegisterForm #content QRadioButton::indicator::unchecked {
+  background: url(./gfx/icon_radio.png); }
+
+#RegisterForm #content QRadioButton::indicator::checked {
+  background: url(./gfx/icon_radio_checked.png); }
+
+#bottomPart QRadioButton::indicator::unchecked {
+  border: 2px solid #c2c2c2;
+  background-color: #f1f1f1; }
+
+#bottomPart QRadioButton::indicator::checked {
+  border: 2px solid #6a6862;
+  background-color: #6a6862; }
+
+QComboBox::drop-down {
+  width: 40px;
+  background: transparent; }
+
+QComboBox::down-arrow {
+  image: url(gfx/arrow_down_dark.png); }
+
+QDateEdit::up-button, QDateEdit::down-button {
+  width: 0; }
+
+QWidget#terms_of_service {
+  background-color: #fff; }
+
+QCheckBox#terms_of_service, QLabel#terms_of_service {
+  font-size: 16px;
+  color: #696961; }
+
+QLabel#terms_of_service {
+  min-width: 645; }
+
+QWidget#customer_funds_protection {
+  background-color: #fff; }
+
+QCheckBox#customer_funds_protection, QLabel#customer_funds_protection,
+QCheckBox#newsletter, QLabel#newsletter {
+  font-size: 16px;
+  color: #696961; }
+
+QLabel#customer_funds_protection,
+QLabel#newsletter {
+  min-width: 645; }
+
+QLineEdit#info {
+  min-width: 320px;
+  max-width: 320px;
+  margin-left: 180px;
+  margin-right: 180px; }
+
+QLineEdit#info QLabel {
+  min-width: 300px;
+  max-width: 300px; }
+
+QDialog QWidget {
+  border: 1px solid #dfdfdf; }
+
+QWidget#date_of_birth {
+  background: none;
+  max-width: 320px; }
+
+QWidget#date_of_birth QComboBox {
+  min-width: 68px; }
+
+QWidget#date_of_birth QComboBox#birth_month {
+  margin-left: 5px;
+  margin-right: 5px; }
+
+QWidget#date_of_birth QComboBox QLabel {
+  margin-left: 0px;
+  margin-right: 24px; }
+
+QWidget#date_of_birth QComboBox#birth_month QLabel {
+  margin-left: 5px;
+  margin-right: 30px; }
+
+QWidget#date_of_birth QComboBox QLineEdit {
+  min-width: 80px; }
+
+WidgetWithErrorField#errorField QWidget#date_of_birth QComboBox[error="true"], WidgetWithErrorField#errorField QWidget#date_of_birth[error="true"] {
+  border-image: none;
+  border-radius: 5px;
+  border: 1px solid #d43b3d; }
+
+QWidget#ExpandWidget {
+  min-width: 685px; }
+
+/* Notification widget session start */
+QWidget#notificationWidget {
+  background-color: #EEDAE3;
+  border: 1px solid #EACDDB;
+  border-radius: 2px;
+  min-width: 680px; }
+
+QLabel#errorMessageLabel {
+  font-size: 16px;
+  color: #CA186C;
+  background: transparent; }
+
+/* Notification widget session end */

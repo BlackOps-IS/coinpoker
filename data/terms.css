@@ -1,0 +1,38 @@
+QWidget#TermsForm {
+  background: rgba(0, 0, 0, 0.75); }
+
+#TermsForm #titleBar {
+  background-color: #2b2d39;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px; }
+
+#TermsForm QWidget#content {
+  border: 1px solid #fff;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px; }
+
+#TermsForm #titleBar #titleLabel {
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  background: none; }
+
+#TermsForm #closeButton {
+  background: none;
+  background-image: url(./gfx/wc_close2.png);
+  background-position: center center;
+  background-origin: padding;
+  background-repeat: none;
+  border: none; }
+
+#TermsForm #content {
+  background-color: #fff; }
+
+#TermsForm #content QLabel#text {
+  color: #6a6964;
+  font-size: 14px;
+  qproperty-alignment: AlignLeft;
+  background-color: #fff; }
+
+#TermsForm #content #scrollAreaWidgetContents, QScrollBar {
+  background-color: #fff; }

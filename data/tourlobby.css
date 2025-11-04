@@ -1,0 +1,332 @@
+/* theme specific mixins */
+/* global mixins */
+QWidget {
+  font-size: 13px;
+  color: #aaaaaa; }
+
+QFrame {
+  border: none; }
+
+SelectBar {
+  min-height: 60px; }
+
+#SelectBarContent {
+  background: #1c1c22;
+  border-top: 1px solid #2c2b31;
+  border-bottom: 1px solid #2c2b31; }
+
+#TourLobby {
+  background-color: #1c1c22; }
+  #TourLobby #Header {
+    border-top: 1px solid #2c2b31; }
+
+#gameTypeInfo, #buyinAmountInfo {
+  color: #db495b;
+  font-weight: bold; }
+
+#Description {
+  font-weight: bold;
+  font-size: 18px; }
+
+#widget_main {
+  background: #26262c; }
+
+#scrollAreaWidgetContents {
+  background: #26262c; }
+
+QScrollBar:vertical {
+  border: none;
+  background: #303037;
+  width: 8px;
+  margin-top: 30px;
+  padding-right: 3px; }
+
+QScrollBar:horizontal {
+  border: none;
+  background: #3b3b43;
+  height: 8px;
+  margin: 0px 1px 3px 1px; }
+
+QScrollBar::handle:vertical, QScrollBar::handle:horizontal {
+  border: none;
+  border-radius: 2px;
+  background-color: #000; }
+
+QScrollBar::handle:vertical {
+  min-height: 90px; }
+
+QScrollBar::handle:horizontal {
+  min-width: 90px; }
+
+QScrollBar::add-line:vertical, QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+  width: 0px;
+  height: 0px; }
+
+QScrollBar::sub-line:vertical {
+  background-color: #1c1c22;
+  height: 30px;
+  width: 8px;
+  subcontrol-origin: margin; }
+
+QAbstractScrollArea::corner {
+  background: transparent; }
+
+#infoScrollArea QScrollBar::sub-line:vertical, #AwardList QScrollBar::sub-line:vertical {
+  height: 0px;
+  width: 0px; }
+
+QScrollBar::add-page:vertical, QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:vertical, QScrollBar::sub-page:horizontal {
+  background: none; }
+
+#viewTableContainer {
+  background-color: #303037; }
+
+#viewTable {
+  color: #ffffff;
+  border: 2px solid #45da84;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  font-size: 17px;
+  min-height: 36px;
+  max-height: 36px;
+  border-radius: 20px;
+  margin: 19px 0;
+  min-width: 170px;
+  max-width: 170px; }
+  #viewTable:hover {
+    background-color: rgba(69, 218, 132, 0.15); }
+  #viewTable:pressed {
+    background-color: #45da84; }
+  #viewTable:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#ActionBtn {
+  min-height: 37px;
+  max-height: 37px;
+  min-width: 150px;
+  font-size: 16px; }
+
+#ActionBtn[action="Register"] {
+  color: #ffffff;
+  border: 2px solid #45da84;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  border-radius: 19px; }
+  #ActionBtn[action="Register"]:hover {
+    background-color: rgba(69, 218, 132, 0.15); }
+  #ActionBtn[action="Register"]:pressed {
+    background-color: #45da84; }
+  #ActionBtn[action="Register"]:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#ActionBtn[action="Unregister"] {
+  color: #ffffff;
+  border: 2px solid #db495b;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  border-radius: 19px; }
+  #ActionBtn[action="Unregister"]:hover {
+    background-color: rgba(219, 73, 91, 0.15); }
+  #ActionBtn[action="Unregister"]:pressed {
+    background-color: #db495b; }
+  #ActionBtn[action="Unregister"]:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#ActionBtn[action="TakeSeat"] {
+  color: #ffffff;
+  border: 2px solid #45b5da;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  border-radius: 19px; }
+  #ActionBtn[action="TakeSeat"]:hover {
+    background-color: rgba(69, 181, 218, 0.15); }
+  #ActionBtn[action="TakeSeat"]:pressed {
+    background-color: #45b5da; }
+  #ActionBtn[action="TakeSeat"]:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#TourLobby QHeaderView {
+  font-size: 12px; }
+
+#TourLobby #label_3 {
+  qproperty-pixmap: url(gfx/logo.png); }
+
+QHeaderView {
+  background-color: #1c1c22;
+  min-height: 30px;
+  text-transform: uppercase; }
+
+QHeaderView::section {
+  background-color: #1c1c22;
+  border: none;
+  color: #aaaaaa;
+  font-weight: normal; }
+
+QTableView, QTableView::item {
+  outline: 0;
+  color: #cccccc;
+  background-color: #303037;
+  border-bottom: 1px solid #3f3f45; }
+
+QTableView::item:selected {
+  background-color: #2b2b31;
+  color: #cccccc; }
+
+#blockRemainingPlayers, #blockCurrentLevel, #blockNextLevel,
+#blockStacks, #blockEntrants, #blockSeatingStartsAt,
+#blockRebuys, #blockRebuysEnd, #blockAddon,
+#blockStartingChips, #blockPlayerPosition, #blockSats {
+  border: 2px solid #3b3b43;
+  border-radius: 4px;
+  margin-bottom: 15px; }
+  #blockRemainingPlayers [type="header"], #blockCurrentLevel [type="header"], #blockNextLevel [type="header"],
+  #blockStacks [type="header"], #blockEntrants [type="header"], #blockSeatingStartsAt [type="header"],
+  #blockRebuys [type="header"], #blockRebuysEnd [type="header"], #blockAddon [type="header"],
+  #blockStartingChips [type="header"], #blockPlayerPosition [type="header"], #blockSats [type="header"] {
+    font-size: 15px;
+    font-weight: normal;
+    color: #cccccc;
+    background-color: #3b3b43;
+    padding: 8px 16px; }
+  #blockRemainingPlayers [type="content"], #blockCurrentLevel [type="content"], #blockNextLevel [type="content"],
+  #blockStacks [type="content"], #blockEntrants [type="content"], #blockSeatingStartsAt [type="content"],
+  #blockRebuys [type="content"], #blockRebuysEnd [type="content"], #blockAddon [type="content"],
+  #blockStartingChips [type="content"], #blockPlayerPosition [type="content"], #blockSats [type="content"] {
+    font-size: 14px;
+    color: #aaaaaa;
+    background-color: #27262c;
+    padding: 8px 16px; }
+
+#topRowHeader > QLabel {
+  font-size: 15px;
+  font-weight: normal;
+  color: #cccccc;
+  background-color: #3b3b43;
+  padding: 8px 16px;
+  border: 2px solid #3b3b43;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px; }
+
+#topRowContent > QLabel {
+  font-size: 14px;
+  color: #aaaaaa;
+  background-color: #27262c;
+  padding: 8px 5px 8px 16px;
+  border: 2px solid #303037;
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  margin-bottom: 15px; }
+
+#blockCurrentLevel, #blockRebuys, #blockPlayerPosition {
+  border-right: 0px;
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px; }
+
+#blockNextLevel, #blockRebuysEnd, #blockRemainingPlayers[position="right"], #blockEntrants[position="right"] {
+  border-top-left-radius: 0px;
+  border-bottom-left-radius: 0px; }
+  #blockNextLevel #nextLevelLabel, #blockRebuysEnd #nextLevelLabel, #blockRemainingPlayers[position="right"] #nextLevelLabel, #blockEntrants[position="right"] #nextLevelLabel {
+    font-size: 15px;
+    font-weight: normal;
+    color: #cccccc; }
+  #blockNextLevel #nextLevelTimer, #blockRebuysEnd #nextLevelTimer, #blockRemainingPlayers[position="right"] #nextLevelTimer, #blockEntrants[position="right"] #nextLevelTimer {
+    color: #db495b;
+    font-size: 13px;
+    font-weight: bold; }
+
+#blockStacks #tournamentStackRow0 {
+  border-bottom: 1px solid #303037; }
+  #blockStacks #tournamentStackRow0 > QLabel {
+    font-size: 14px;
+    color: #666666; }
+
+#blockStacks #tournamentStackRow1 > QLabel {
+  font-size: 16px;
+  font-weight: bold; }
+
+#blockStartingChips QLabel {
+  font-weight: bold; }
+
+#blockPlayerPosition #playerPosition {
+  color: #45b5da; }
+
+#AwardList {
+  border: none;
+  color: #aaaaaa;
+  font-size: 14px;
+  background-color: #26262c; }
+
+#AwardList QScrollBar:vertical {
+  background: #27262c;
+  margin: 0px; }
+
+#blockAwardList {
+  border-radius: 4px;
+  border: 2px solid #dc495b; }
+  #blockAwardList #AwardListTitle {
+    background-color: #dc495b;
+    padding: 13px 16px; }
+    #blockAwardList #AwardListTitle #icon {
+      background: url("./gfx/award_list_icon.png") no-repeat center center; }
+    #blockAwardList #AwardListTitle #awardList_title, #blockAwardList #AwardListTitle #awardList_amount {
+      color: #fefefe; }
+    #blockAwardList #AwardListTitle #awardList_title {
+      font-size: 13px; }
+  #blockAwardList QTableView, #blockAwardList QTableView::item, #blockAwardList [type="cell"] {
+    outline: 0;
+    color: #aaaaaa;
+    background-color: #27262c;
+    border: none;
+    font-size: 14px;
+    font-weight: bold; }
+  #blockAwardList [type="cell"] {
+    border-bottom: 1px solid #303037; }
+  #blockAwardList [row="0"] {
+    color: #45b5da; }
+  #blockAwardList [column="0"] {
+    padding-left: 9px; }
+  #blockAwardList [column="1"] {
+    padding-right: 9px; }
+  #blockAwardList QScrollBar:vertical {
+    width: 4px;
+    margin-top: 0px;
+    padding-right: 0px;
+    background-color: transparent; }
+  #blockAwardList QScrollBar::sub-line:vertical {
+    height: 0px; }
+  #blockAwardList QScrollBar::handle:vertical {
+    border: none;
+    border-radius: 2px;
+    background-color: rgba(0, 0, 0, 0.3);
+    min-height: 90px; }
+
+#blockAwardListContent {
+  padding: 10px 15px 15px 15px; }
+
+#tabInfo, #tabBlinds, #tabTablesContainer {
+  border-right: 1px solid #1c1c22; }
+
+CustomTableView {
+  background-color: #303037; }
+
+#ListSatellitesWidget QScrollBar::handle:vertical {
+  min-height: 40px; }
+
+#ListSatellitesWidget CustomTableView {
+  background-color: #26262c; }
+
+#ListSatellitesWidget #scrollbarContainer {
+  background-color: #1c1c22; }

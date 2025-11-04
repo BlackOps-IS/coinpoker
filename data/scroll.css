@@ -1,0 +1,17 @@
+#contentScrollArea QScrollBar {
+  border: none;
+  width: 8px;
+  padding: 0px;
+  margin: 0px; }
+
+#contentScrollArea QScrollBar:vertical {
+  border: none;
+  width: 8px;
+  margin: 0px;
+  padding-right: 3px; }
+
+#contentScrollArea QScrollBar::handle:vertical {
+  padding: 0px;
+  border-radius: 2px;
+  background-color: #000;
+  min-height: 30px; }

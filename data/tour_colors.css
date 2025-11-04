@@ -1,0 +1,37 @@
+/* theme specific mixins */
+/* global mixins */
+QWidget {
+  background-color: #26262c; }
+
+#TourColors {
+  padding: 20px; }
+
+#TourColorOption {
+  font-size: 16px;
+  font-weight: normal;
+  color: #aaaaaa;
+  spacing: 12px; }
+
+#TourColor {
+  color: black;
+  width: 55px;
+  height: 20px;
+  min-width: 55px;
+  min-height: 25px;
+  max-width: 55px;
+  max-height: 25px;
+  border-radius: 5px;
+  border: 1px solid #464B68; }
+
+#TourColorChangeColorHeader {
+  font-size: 16px;
+  font-weight: bold;
+  color: #aaaaaa;
+  text-transform: uppercase;
+  spacing: 12px; }
+
+#TourColorChangeColorDescription {
+  padding-top: 5px;
+  font-size: 15px;
+  font-weight: normal;
+  color: #aaaaaa; }

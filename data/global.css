@@ -1,0 +1,73 @@
+/* theme specific mixins */
+/* global mixins */
+QDateEdit, QPushButton, QComboBox, QComboBox QListView, QLineEdit, QLabel, QRadioButton, QCheckBox {
+  font-size: 20px; }
+
+QDateEdit, QPushButton, QComboBox QListView {
+  min-height: 46px; }
+
+QDateEdit, QComboBox, QComboBox QListView, QLineEdit, QLabel, QRadioButton, QCheckBox {
+  color: #cccccc; }
+
+QCheckBox::indicator {
+  height: 30px;
+  width: 30px;
+  background-color: #fff; }
+
+QCheckBox::indicator::unchecked {
+  background: url(./gfx/icon_checkbox.png); }
+
+QCheckBox::indicator::checked {
+  background: url(./gfx/icon_checkbox_checked.png); }
+
+QDateEdit, QComboBox QListView {
+  border: 1px solid #dfdfdf; }
+
+QPushButton {
+  color: #ffffff;
+  border: 2px solid #db495b;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal; }
+  QPushButton:hover {
+    background-color: rgba(219, 73, 91, 0.15); }
+  QPushButton:pressed {
+    background-color: #db495b; }
+  QPushButton:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+QPushButton:pressed {
+  padding-top: 2px; }
+
+QLineEdit, QComboBox {
+  min-height: 46px;
+  border-radius: 25px;
+  border: 2px solid #666666;
+  border-image: none;
+  lineedit-password-character: 8226; }
+
+QComboBox QListView {
+  max-width: 1000px; }
+
+QScrollBar:vertical {
+  border: none;
+  background: transparent;
+  width: 8px;
+  padding-right: 3px; }
+
+QScrollBar:horizontal {
+  border: none; }
+
+QScrollBar::handle:vertical {
+  border-radius: 2px;
+  background-color: #000;
+  min-height: 90px; }
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+  width: 0px;
+  height: 0px; }
+
+QScrollBar::add-page:vertical {
+  background: none; }

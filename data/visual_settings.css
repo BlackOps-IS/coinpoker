@@ -1,0 +1,28 @@
+/* theme specific mixins */
+/* global mixins */
+QWidget {
+  background-color: #26262c; }
+
+BasicButton {
+  padding: 2px;
+  border-radius: 5px;
+  border: 2px solid #3b3b43; }
+  BasicButton [type="cardFace"], BasicButton [type="cardBack"] {
+    qproperty-minimumSize: 59px 35px;
+    qproperty-maximumSize: 59px 35px;
+    margin: 3px;
+    border-radius: 2px; }
+  BasicButton [type="tableBgColor"] {
+    qproperty-minimumSize: 59px 35px;
+    qproperty-maximumSize: 59px 35px; }
+
+BasicButton:checked {
+  border: 2px solid #db495b; }
+
+QPushButton {
+  min-width: 205px; }
+
+QLabel {
+  color: #cccccc;
+  font-size: 16px;
+  font-weight: bold; }

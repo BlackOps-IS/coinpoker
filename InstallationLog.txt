@@ -1,0 +1,51 @@
+************************************* Invoked: Tue Nov 4 17:03:43 2025
+[0] Arguments: C:\Users\black\Downloads\CoinPokerSetup.exe
+[6] Operations sanity check succeeded.
+[298] Loaded control script ":/metadata/installer-config/controlscript_qs.qs"
+[298] Using control script: ":/metadata/installer-config/controlscript_qs.qs"
+[2055] Control script callback "TargetDirectoryPageCallback" does not exist.
+[3135] Control script callback "StartMenuDirectoryPageCallback" does not exist.
+[3785] Tmp and install directories are on the same volume. Volume mount point: "C:\\" Free space available: "1.36 TiB"
+[3785] Installation space required: "577.12 MiB" Temporary space required: "256.00 MiB" Local repository size: "0.00 bytes"
+[4678] Control script callback "PerformInstallationPageCallback" does not exist.
+[4708] backup  operation: Mkdir
+[4708] 	- arguments: C:/CoinPoker
+[4708] Done
+[4708] perform  operation: Mkdir
+[4708] 	- arguments: C:/CoinPoker
+[4708] Done
+[4709] Install size: 1 components
+[4711] backup com.coinpoker operation: Extract
+[4711] 	- arguments: installer://com.coinpoker/5.19CoinPoker.7z, C:\CoinPoker
+[4711] Done
+[4711] perform com.coinpoker operation: Extract
+[4711] 	- arguments: installer://com.coinpoker/5.19CoinPoker.7z, C:\CoinPoker
+[9275] Done
+[9275] backup com.coinpoker operation: AppendFile
+[9275] 	- arguments: C:\CoinPoker/affiliate.txt, C:/Users/black/Downloads/CoinPokerSetup.exe
+[9275] Done
+[9275] perform com.coinpoker operation: AppendFile
+[9275] 	- arguments: C:\CoinPoker/affiliate.txt, C:/Users/black/Downloads/CoinPokerSetup.exe
+[9275] Done
+[9276] backup com.coinpoker operation: CreateShortcut
+[9276] 	- arguments: C:\CoinPoker/Lobby.exe, C:\Users\black\Desktop/CoinPoker.lnk
+[9276] Done
+[9276] perform com.coinpoker operation: CreateShortcut
+[9276] 	- arguments: C:\CoinPoker/Lobby.exe, C:\Users\black\Desktop/CoinPoker.lnk
+[9362] Done
+[9363] backup com.coinpoker operation: CreateShortcut
+[9363] 	- arguments: C:\CoinPoker/Lobby.exe, C:\Users\black\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\CoinPoker/CoinPoker.lnk
+[9363] Done
+[9363] perform com.coinpoker operation: CreateShortcut
+[9363] 	- arguments: C:\CoinPoker/Lobby.exe, C:\Users\black\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\CoinPoker/CoinPoker.lnk
+[9368] Done
+[9368] backup com.coinpoker operation: CreateShortcut
+[9368] 	- arguments: C:\CoinPoker/uninstall.exe, C:\Users\black\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\CoinPoker/Uninstall CoinPoker.lnk
+[9368] Done
+[9369] perform com.coinpoker operation: CreateShortcut
+[9369] 	- arguments: C:\CoinPoker/uninstall.exe, C:\Users\black\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\CoinPoker/Uninstall CoinPoker.lnk
+[9373] Done
+[9375] Writing maintenance tool: "C:\\CoinPoker/uninstall.exe.new"
+[9412] Wrote permissions for maintenance tool.
+[9468] Maintenance tool restart: false.
+[9470] Control script callback "FinishedPageCallback" does not exist.

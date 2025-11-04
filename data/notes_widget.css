@@ -1,0 +1,72 @@
+/* theme specific mixins */
+/* global mixins */
+#NotesWidget {
+  background: rgba(0, 0, 0, 0.5); }
+
+#NotesWidget #titleBar {
+  background-color: #1d1c22;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px; }
+
+#NotesWidget #titleBar #titleLabel {
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold; }
+
+#NotesWidget #titleBar #closeButton {
+  background: none;
+  border: none;
+  background-image: url(./gfx/wc_close2.png);
+  background-position: center center;
+  background-origin: padding;
+  background-repeat: none; }
+
+#NotesWidget #nickname {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff; }
+
+#NotesWidget #content {
+  background-color: #27262c; }
+
+#NotesWidget #NotesAvatarWidget {
+  qproperty-avatarBorderColor: #45da83; }
+
+#NotesWidget #inputTextEdit {
+  border-radius: 5px;
+  border: 1px solid #26252b;
+  background-color: #303136;
+  padding: 10px;
+  color: #cccccc; }
+
+#NotesWidget #saveButton {
+  background-color: #0FA051; }
+
+#NotesWidget #saveButton:disabled {
+  background-color: #5c5c5c; }
+
+#NotesWidget #saveButton {
+  color: #ffffff;
+  border: 2px solid #45db82;
+  background-color: #27262c;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal; }
+  #NotesWidget #saveButton:hover {
+    background-color: rgba(69, 219, 130, 0.15); }
+  #NotesWidget #saveButton:pressed {
+    background-color: #45db82; }
+  #NotesWidget #saveButton:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#NotesWidget QComboBox {
+  background-color: #1d1c22;
+  border-radius: 4px; }
+
+QWidget:item {
+  background-color: #1d1c22; }
+
+QComboBoxListView {
+  border: none;
+  outline: 0; }

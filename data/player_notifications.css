@@ -1,0 +1,29 @@
+PlayerNotifications {
+  background-color: rgba(0, 0, 0, 0.6);
+  font-weight: normal; }
+
+PlayerNotifications #closeIcon {
+  background-image: url(gfx/wc_close2.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-right: 10px; }
+
+PlayerNotifications #textIcon {
+  margin-left: 10px; }
+
+PlayerNotifications #text {
+  color: #FFFFFF;
+  font-size: 14px; }
+
+PlayerNotifications #actionButton {
+  color: #FFFFFF;
+  background-color: transparent;
+  qproperty-borderRadius: 0.5;
+  qproperty-borderWidth: 2;
+  qproperty-borderColor: #45da84;
+  border: 2px solid #45da84 l;
+  padding: 3px 10px;
+  outline: 0;
+  text-transform: normal; }
+  PlayerNotifications #actionButton:hover {
+    background-color: rgba(69, 218, 132, 0.15); }

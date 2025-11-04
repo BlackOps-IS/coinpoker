@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<locales>
+	<locale name="en_GB"/>
+	<locale name="de_DE"/>
+	<locale name="fr_FR"/>
+	<locale name="pt_BR"/>
+	<locale name="ru_RU"/>
+	<locale name="zh_CN"/>
+	<locale name="es_ES"/>
+	<locale name="ja_JP"/>
+	<locale name="tr_TR"/>
+</locales>

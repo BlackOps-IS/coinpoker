@@ -1,0 +1,57 @@
+/* theme specific mixins */
+/* global mixins */
+ExpandWidget {
+  background-color: #f1f1f1;
+  border-radius: 5px;
+  border: 1px solid #dfdfdf;
+  margin-bottom: 0px;
+  margin-top: 0px; }
+
+ExpandWidget #titleBar {
+  background-color: #f1f1f1;
+  border: 1px solid #dfdfdf;
+  height: 50px;
+  max-height: 50px; }
+
+ExpandWidget #titleBar QLabel {
+  qproperty-alignment: AlignVCenter;
+  margin: 0px;
+  background: transparent; }
+
+ExpandWidget #titleBar #check {
+  height: 30px;
+  outline: 0; }
+
+ExpandWidget #titleBar #check::indicator::unchecked {
+  height: 30px;
+  width: 30px;
+  background: url(./gfx/icon_collapse_open.png);
+  image: none;
+  border: none; }
+
+ExpandWidget #titleBar #check::indicator::checked {
+  height: 30px;
+  width: 30px;
+  background: url(./gfx/icon_collapse_close.png);
+  image: none;
+  border: none; }
+
+ExpandWidget #titleBar #check::indicator::!enabled {
+  background: url(./gfx/icon_collapse_close.png); }
+
+ExpandWidget #content {
+  background: none;
+  border-top: 1px solid #dfdfdf; }
+
+ExpandWidget #content QLabel#title {
+  font-size: 18px;
+  background: none; }
+
+ExpandWidget QWidget#container QPushButton#file {
+  background-color: #0FA051;
+  background-image: url(./gfx/icon_button_upload.png);
+  background-position: right center;
+  background-origin: padding;
+  background-repeat: none;
+  padding-right: 50px;
+  font-weight: normal; }

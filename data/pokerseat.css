@@ -1,0 +1,57 @@
+PokerSeat {
+  qproperty-takeSeatX: 38;
+  qproperty-takeSeatY: 0;
+  qproperty-takeSeatSize: 122px 122px; }
+
+#AvatarCircleBorderColor, #AvatarCircleBorderColorInactive {
+  color: rgba(90, 88, 85, 0); }
+
+#AvatarCircleGradientColor1 {
+  color: #aa2379; }
+
+#AvatarCircleGradientColor2 {
+  color: #dccc31; }
+
+#AvatarCircleGradientColor3 {
+  color: #5aa054; }
+
+#AvatarCircleTimeBankBorderColor {
+  color: #cb196d; }
+
+PokerSeat {
+  qproperty-takeSeatX: 0;
+  qproperty-takeSeatY: 60;
+  qproperty-takeSeatSize: 198px 62px; }
+
+#NickName {
+  color: white; }
+
+#TakeSeat {
+  border-image: url(gfx/seatopen1.png) stretch;
+  color: #ffffff;
+  font-weight: bold; }
+
+#TakeSeat::hover {
+  border-image: url(gfx/seatopen2.png) stretch; }
+
+#TakeSeat::pressed {
+  border-image: url(gfx/seatopen1.png) stretch;
+  padding-top: 1px;
+  margin-top: 1px; }
+
+#TakeSeat::disabled {
+  color: transparent;
+  etch-disabled-text: transparent;
+  border-image: url(gfx/seatopen3.png) stretch; }
+
+#AvatarCircleBorderColor, #AvatarCircleBorderColorInactive {
+  color: black; }
+
+#AvatarCircleBorderColorInactive {
+  color: rgba(255, 255, 255, 0.5); }
+
+#AvatarCircleGradientColor1, #AvatarCircleGradientColor2, #AvatarCircleGradientColor3 {
+  color: #ffa814; }
+
+#AvatarCircleTimeBankBorderColor {
+  color: #db495b; }

@@ -1,0 +1,72 @@
+/* theme specific mixins */
+/* global mixins */
+QCheckBox {
+  font-size: 13px;
+  color: #ffffff; }
+
+QCheckBox::indicator {
+  height: 20px;
+  width: 20px;
+  background-color: #fff; }
+
+QCheckBox::indicator::unchecked {
+  background: url(./gfx/icon_checkbox20.png); }
+
+QCheckBox::indicator::checked {
+  background: url(./gfx/icon_checkbox20_checked.png); }
+
+WhatsNew {
+  background: rgba(0, 0, 0, 0.75); }
+
+#titleBar {
+  min-height: 39px;
+  background-color: #26262c;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  border-bottom: 1px solid #414147; }
+  #titleBar #titleLabel {
+    margin: 0px 20px;
+    color: #abadb4;
+    font-size: 14px;
+    font-weight: normal; }
+  #titleBar #closeButton {
+    border: none;
+    background: none;
+    background-image: url(./gfx/wc_close_small.png);
+    background-position: center center;
+    background-origin: padding;
+    background-repeat: none; }
+    #titleBar #closeButton:hover {
+      background-image: url(./gfx/wc_close_small_hover.png); }
+
+#content {
+  background-color: #26262c; }
+  #content #image {
+    padding: 20px 20px 0px 20px; }
+  #content #message {
+    padding: 20px 20px 15px 20px; }
+
+#controls {
+  background-color: #26262c;
+  border-top: 1px solid #414147; }
+  #controls #pushButton {
+    color: #ffffff;
+    border: 2px solid #67c28e;
+    background-color: #26262c;
+    border-radius: 25px;
+    outline: 0;
+    text-transform: normal;
+    height: 40px;
+    width: 100px;
+    font-size: 14px;
+    font-weight: normal;
+    border-radius: 20px;
+    color: #fefefe;
+    margin: 5px 10px 5px 10px; }
+    #controls #pushButton:hover {
+      background-color: rgba(103, 194, 142, 0.15); }
+    #controls #pushButton:pressed {
+      background-color: #67c28e; }
+    #controls #pushButton:disabled {
+      color: grey;
+      border: 2px solid grey; }

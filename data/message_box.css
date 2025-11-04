@@ -1,0 +1,16 @@
+QMessageBox {
+  background-color: #fff;
+  border: 1px solid #dfdfdf;
+  padding: 30px; }
+
+QMessageBox QLabel {
+  color: #696961; }
+
+QPushButton {
+  font-weight: bold;
+  border-radius: 5px;
+  color: #fff;
+  background-color: #6b6863;
+  outline: 0;
+  padding-left: 10px;
+  padding-right: 10px; }

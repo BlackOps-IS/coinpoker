@@ -1,0 +1,12 @@
+Civic {
+  background-color: #26262c;
+  border: 3px solid; }
+
+Civic[is_active=true] {
+  border-color: #1c1c22; }
+
+Civic[is_active=false] {
+  border-color: #1c1c22; }
+
+QWebEngineView {
+  background: #2c2c32; }

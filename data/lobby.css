@@ -1,0 +1,277 @@
+/* theme specific mixins */
+/* global mixins */
+QToolTip {
+  border: none;
+  border-radius: 5px;
+  background-color: #2B2D39;
+  color: white;
+  font-size: 14px; }
+
+QPushButton[ButtonType="Games"] {
+  min-height: 40px;
+  min-width: 150px;
+  background-color: #1c1c22;
+  margin: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: none;
+  color: #ffffff;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  qproperty-iconSize: 40px;
+  text-transform: none;
+  border-radius: 20px;
+  border: 2px solid #db495b;
+  outline: none; }
+
+QPushButton[ButtonType="Games"]:hover {
+  background-color: #db495b;
+  color: #ffffff; }
+
+QPushButton[ButtonType="Games"]:disabled {
+  background-color: #403D44;
+  color: #82828A; }
+
+QPushButton[ButtonType="Games"]:checked {
+  color: #ffffff;
+  background-color: #1c1c22; }
+
+QPushButton[ButtonType="Options"] {
+  max-height: 36px;
+  min-height: 36px;
+  max-width: 30px;
+  min-width: 30px;
+  background-color: #1c1c22;
+  border-radius: 0px;
+  padding-left: 6px;
+  margin-bottom: 9px;
+  padding-bottom: 0px;
+  qproperty-iconSize: 40px; }
+
+QPushButton[ButtonType="Options"]:hover {
+  background-color: #1c1c22; }
+
+QPushButton[ButtonType="Options"]:checked {
+  background-color: #1c1c22; }
+
+QPushButton[ItemType="6"]:checked {
+  background-color: #1c1c22; }
+
+QPushButton[ButtonType="Options"]:disabled {
+  background-color: #1c1c22; }
+
+#socialIcons > QPushButton {
+  background-position: center center;
+  background-origin: padding;
+  background-repeat: none;
+  width: 26px;
+  height: 26px;
+  margin-bottom: 0px;
+  margin-top: 5px;
+  margin-left: 0px;
+  border: 0px solid black; }
+
+#twitterSocialIcon {
+  background-image: url("./gfx/socialIcons/default/Twitter.png"); }
+
+#facebookSocialIcon {
+  background-image: url("./gfx/socialIcons/default/Facebook.png"); }
+
+#instagramSocialIcon {
+  background-image: url("./gfx/socialIcons/default/Instagram.png"); }
+
+#discordSocialIcon {
+  background-image: url("./gfx/socialIcons/default/Discord.png"); }
+
+#linkedinSocialIcon {
+  background-image: url("./gfx/socialIcons/default/LinkedIn.png"); }
+
+#redditSocialIcon {
+  background-image: url("./gfx/socialIcons/default/Reddit.png"); }
+
+#telegramSocialIcon {
+  background-image: url("./gfx/socialIcons/default/Telegram.png"); }
+
+#twitterSocialIcon:hover {
+  background-image: url("./gfx/socialIcons/hovered/Twitter.png"); }
+
+#facebookSocialIcon:hover {
+  background-image: url("./gfx/socialIcons/hovered/Facebook.png"); }
+
+#instagramSocialIcon:hover {
+  background-image: url("./gfx/socialIcons/hovered/Instagram.png"); }
+
+#discordSocialIcon:hover {
+  background-image: url("./gfx/socialIcons/hovered/Discord.png"); }
+
+#linkedinSocialIcon:hover {
+  background-image: url("./gfx/socialIcons/hovered/LinkedIn.png"); }
+
+#redditSocialIcon:hover {
+  background-image: url("./gfx/socialIcons/hovered/Reddit.png"); }
+
+#telegramSocialIcon:hover {
+  background-image: url("./gfx/socialIcons/hovered/Telegram.png"); }
+
+#langSelector {
+  padding-bottom: 12px; }
+
+#langSelector:pressed {
+  border: 0px; }
+
+QWidget {
+  font-size: 15px; }
+
+#Balance, #Inplay {
+  color: #feffff;
+  font-weight: normal; }
+
+#HLine1, #HLine2 {
+  border: none; }
+
+#NickName, #MoneyAvailableSeparator {
+  color: #db495b;
+  font-weight: bold; }
+
+#MoneyAvailable, #MoneyAvailableSecond, #MoneyInPlay {
+  color: #db495b;
+  font-weight: bold; }
+
+#btnConvert {
+  color: #45da83;
+  font-size: 12px;
+  font-weight: normal; }
+
+QPushButton#ButtonLogout, #ButtonLogout::pressed {
+  background-image: none;
+  background-position: left center;
+  background-origin: padding;
+  background-repeat: none;
+  padding-left: 18px;
+  padding-right: 0px;
+  border: 0;
+  color: #db495b;
+  font-weight: bold; }
+
+#MoneyInPlay {
+  margin-right: 0px; }
+
+#LobbyHeader {
+  min-height: 90;
+  max-height: 90;
+  border: none;
+  background-color: #1c1c22;
+  border-top: 1px solid #2c2c32; }
+
+#Banner {
+  min-height: 90;
+  max-height: 90;
+  background: #492338;
+  border: none; }
+
+#LangMenu {
+  qproperty-backgroundColor: #1c1c22;
+  qproperty-borderColor: #2c2c32;
+  qproperty-shadowColor: #3f3f3f; }
+
+#LangMenu QWidget#content {
+  font-size: 10px; }
+
+#LangMenu QWidget#content QLabel {
+  color: #666666; }
+
+#LangMenu QWidget#content QLabel#label {
+  margin-left: 30px;
+  margin-right: 0px; }
+
+#LangMenu QWidget#content QLabel#icon {
+  margin-left: 30px;
+  margin-right: 30px; }
+
+#LangMenu QWidget#content BasicButton {
+  min-height: 40px; }
+
+#LangMenu QWidget#content BasicButton:hover, #LangMenu BasicButton:checked {
+  background: #282830;
+  border: none; }
+
+QWidget#Lobby {
+  background-color: #201E2C;
+  border: 3px solid; }
+
+QWidget#Lobby QWidget#linkText {
+  color: #db495b; }
+
+QWidget#Lobby[is_active=true] {
+  border-color: #1c1c22; }
+
+QWidget#Lobby[is_active=false] {
+  border-color: #1c1c22; }
+
+QWidget#buttonsLine QWidget {
+  outline: 0; }
+
+QWidget#statusbar {
+  background-color: #1c1c22; }
+
+#SpinnerWidget {
+  background: #26262c; }
+
+#SpinnerWidget Spinner {
+  qproperty-spinner_color: #db495b; }
+
+#sliderLeftSideWidget QPushButton {
+  color: #ffffff;
+  border: 2px solid #666666;
+  background-color: transparent;
+  border-radius: 25px;
+  outline: 0;
+  text-transform: normal;
+  color: #ffffff;
+  font-size: 12px;
+  text-transform: uppercase;
+  border-radius: 17px;
+  padding-left: 15px;
+  padding-right: 15px; }
+  #sliderLeftSideWidget QPushButton:hover {
+    background-color: rgba(102, 102, 102, 0.15); }
+  #sliderLeftSideWidget QPushButton:pressed {
+    background-color: #666666; }
+  #sliderLeftSideWidget QPushButton:disabled {
+    color: grey;
+    border: 2px solid grey; }
+
+#sliderLeftSideWidget #leftTitleLabel {
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #fff; }
+
+#sliderLeftSideWidget #leftDescLabel {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #fff; }
+
+#sliderLeftSideWidget QGroupBox, #sliderLeftSideWidget QGroupBox QWidget {
+  border: 0;
+  outline: 0; }
+
+#sliderLeftSideWidget QRadioButton::indicator {
+  border-radius: 7px;
+  height: 10px;
+  width: 10px; }
+
+#sliderLeftSideWidget QRadioButton::indicator::unchecked {
+  border: 2px solid #363636;
+  background-color: none; }
+
+#sliderLeftSideWidget QRadioButton::indicator::checked {
+  border: 2px solid #45b5da;
+  background-color: #45b5da; }
+
+#badBeatJackpotLabel {
+  color: #ffffff;
+  padding-bottom: 20px; }
+
+TabCasino {
+  qproperty-background_color: #26262c; }
